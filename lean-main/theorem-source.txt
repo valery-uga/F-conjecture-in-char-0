@@ -1,0 +1,12 @@
+\begin{theorem}\label{thm:main}
+Let $p>2^{816}$ be a prime, let $\zeta_{3p}$ be a primitive root of unity of order $3p$, and put
+\[
+      k=\bQ(\zeta_{3p}),\qquad K=k(t).
+\]
+Let $z_1=0$, $z_2=1$, $z_3=t$, $z_4,z_5,\dots$ be any enumeration of $K$ without repetitions.
+For every sufficiently large $m$ the class of the curve
+\[
+   c_m\colon\ \bP^1\to\oM_{0,m+1},\qquad t\longmapsto\bigl(\bP^1;\ \infty,z_1(t),\dots,z_m(t)\bigr),
+\]
+does not lie in the F-cone of $\oM_{0,m+1}$.
+\end{theorem}

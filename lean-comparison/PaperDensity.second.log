@@ -1,0 +1,5 @@
+Endpoint RationalSections.Blocks.scarce_list_upper_half
+Transitive closure: 35332 declarations, including 25578 theorems.
+Axioms: #[propext, Quot.sound, Classical.choice]
+Lean4Lean made 34207 successful addDecl calls.
+Lean4Lean replay passed for all 1 endpoints and 35332 declarations.

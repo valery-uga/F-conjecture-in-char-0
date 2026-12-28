@@ -1,0 +1,5 @@
+Endpoint RationalSections.Localization.JointLaw.directions_of_invariant_law
+Transitive closure: 38588 declarations, including 28404 theorems.
+Axioms: #[propext, Quot.sound, Classical.choice]
+Lean4Lean made 37412 successful addDecl calls.
+Lean4Lean replay passed for all 1 endpoints and 38588 declarations.

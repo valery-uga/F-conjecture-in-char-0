@@ -1,0 +1,13 @@
+Endpoint RationalSections.Localization.PaperLocal.mass
+Endpoint RationalSections.Localization.PaperLocal.localisation
+Endpoint RationalSections.Localization.PaperLocal.combined
+Endpoint RationalSections.Localization.PaperLocal.contradiction
+Transitive closure: 76465 declarations, including 58983 theorems.
+Axioms: #[propext, Quot.sound, Classical.choice]
+CheckedProofs:defnDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.valueGroupEquiv: lean4lean took 1011
+CheckedProofs:thmDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.valueGroupOrderIso._proof_11: lean4lean took 1049
+CheckedProofs:thmDecl RationalSections.Localization.shift_chart: lean4lean took 57351
+CheckedProofs:thmDecl RationalSections.Localization.other_active: lean4lean took 13529
+CheckedProofs:thmDecl RationalSections.Localization.degree_transports: lean4lean took 54557
+Lean4Lean made 74833 successful addDecl calls.
+Lean4Lean replay passed for all 4 endpoints and 76465 declarations.

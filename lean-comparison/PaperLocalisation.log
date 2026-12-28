@@ -1,0 +1,4 @@
+'RationalSections.Localization.PaperLocal.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalSections.Localization.PaperLocal.localisation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalSections.Localization.PaperLocal.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalSections.Localization.PaperLocal.contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]

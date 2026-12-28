@@ -1,0 +1,62 @@
+ZeroMain.theorem_1_1 uses 89068 declarations.
+  includes RationalSections.Localization.numerical_obstruction
+  includes RationalSections.LabelHeight.integral_separator
+  includes RationalSections.Localization.verified_cyclotomic
+  includes RationalSections.Localization.verified_gap
+  includes RationalSections.Compactness.invariant_measure
+  includes RationalSections.Localization.word_recurrence
+  includes RationalSections.Localization.direct_arithmetic
+  includes ZeroMain.Space.StandardFacts
+  includes ZeroMain.Space.Kapranov
+  includes ZeroMain.Space.ExtendsLists
+  includes ZeroMain.CurveClasses.FCone
+  includes ZeroMain.Space.Realizes
+  includes ZeroMain.uniform_separation
+  includes ZeroMain.Space.StandardFacts.separates
+  includes ZeroMain.Space.Retain.on_family
+  includes ZeroMain.degree_from_sections
+  includes ZeroMain.active_iff
+  includes ZeroMain.CurveClasses.Forget.on_F
+  includes ZeroMain.CurveClasses.nonneg_of_mem
+  includes ZeroMain.c_embedding
+  includes ZeroMain.eq_of_cofinite
+  includes ZeroMain.closed_of_retraction
+ZeroMain.theorem_1_1_at_root uses 90076 declarations.
+  includes ZeroMain.theorem_1_1
+  includes ZeroMain.embedding_at_root
+  includes ZeroMain.c_spec
+RationalSections.Localization.numerical_obstruction uses 77048 declarations.
+  includes RationalSections.Localization.verified_cyclotomic
+  excludes ZeroMain.Space.StandardFacts
+  excludes ZeroMain.Space.Kapranov
+  excludes ZeroMain.Space.ExtendsLists
+  excludes ZeroMain.CurveClasses.FCone
+  excludes ZeroMain.Space.Realizes
+ZeroMain.Space.Retain.on_family uses 28544 declarations.
+  includes ZeroMain.degree_from_sections
+  excludes RationalSections.Localization.numerical_obstruction
+  excludes RationalSections.LabelHeight.integral_separator
+  excludes RationalSections.Localization.verified_cyclotomic
+  excludes RationalSections.Localization.verified_gap
+  excludes RationalSections.Compactness.invariant_measure
+  excludes RationalSections.Localization.word_recurrence
+  excludes RationalSections.Localization.direct_arithmetic
+ZeroMain.CurveClasses.Forget.on_F uses 5808 declarations.
+  includes ZeroMain.active_iff
+  excludes RationalSections.Localization.numerical_obstruction
+  excludes RationalSections.LabelHeight.integral_separator
+  excludes RationalSections.Localization.verified_cyclotomic
+  excludes RationalSections.Localization.verified_gap
+  excludes RationalSections.Compactness.invariant_measure
+  excludes RationalSections.Localization.word_recurrence
+  excludes RationalSections.Localization.direct_arithmetic
+ZeroMain.c_embedding uses 32315 declarations.
+  includes ZeroMain.eq_of_cofinite
+  excludes RationalSections.Localization.numerical_obstruction
+  excludes RationalSections.LabelHeight.integral_separator
+  excludes RationalSections.Localization.verified_cyclotomic
+  excludes RationalSections.Localization.verified_gap
+  excludes RationalSections.Compactness.invariant_measure
+  excludes RationalSections.Localization.word_recurrence
+  excludes RationalSections.Localization.direct_arithmetic
+All dependency checks passed.

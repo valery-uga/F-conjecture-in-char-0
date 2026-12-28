@@ -1,0 +1,3 @@
+'RationalSections.Localization.JointLaw.directions_of_invariant_law' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

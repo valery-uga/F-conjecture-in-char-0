@@ -1,0 +1,7 @@
+Endpoint RationalSections.Localization.PaperLocal.mass
+Endpoint RationalSections.Localization.PaperLocal.localisation
+Endpoint RationalSections.Localization.PaperLocal.combined
+Endpoint RationalSections.Localization.PaperLocal.contradiction
+Transitive closure: 76465 declarations, including 58983 theorems.
+Axioms: #[propext, Quot.sound, Classical.choice]
+From-scratch replay passed for all 4 endpoints and 76465 declarations.

@@ -1,0 +1,4 @@
+Endpoint RationalSections.Blocks.scarce_list_upper_half
+Transitive closure: 35332 declarations, including 25578 theorems.
+Axioms: #[propext, Quot.sound, Classical.choice]
+From-scratch replay passed for all 1 endpoints and 35332 declarations.

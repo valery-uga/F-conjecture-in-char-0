@@ -1,0 +1,17 @@
+Endpoint ZeroMain.theorem_1_1
+Endpoint ZeroMain.theorem_1_1_at_root
+Endpoint ZeroMain.uniform_separation
+Endpoint ZeroMain.c_spec
+Endpoint ZeroMain.c_embedding
+Endpoint ZeroMain.Space.Retain.on_family
+Endpoint ZeroMain.CurveClasses.Forget.on_F
+Endpoint ZeroMain.infinity_outside
+Transitive closure: 90088 declarations, including 68575 theorems.
+Axioms: #[propext, Quot.sound, Classical.choice]
+CheckedProofs:defnDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.valueGroupEquiv: lean4lean took 1037
+CheckedProofs:thmDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.valueGroupOrderIso._proof_11: lean4lean took 1068
+CheckedProofs:thmDecl RationalSections.Localization.shift_chart: lean4lean took 58042
+CheckedProofs:thmDecl RationalSections.Localization.degree_transports: lean4lean took 52636
+CheckedProofs:thmDecl RationalSections.Localization.other_active: lean4lean took 13667
+Lean4Lean made 88018 successful addDecl calls.
+Lean4Lean replay passed for all 8 endpoints and 90088 declarations.

@@ -1,0 +1,11 @@
+Endpoint ZeroMain.theorem_1_1
+Endpoint ZeroMain.theorem_1_1_at_root
+Endpoint ZeroMain.uniform_separation
+Endpoint ZeroMain.c_spec
+Endpoint ZeroMain.c_embedding
+Endpoint ZeroMain.Space.Retain.on_family
+Endpoint ZeroMain.CurveClasses.Forget.on_F
+Endpoint ZeroMain.infinity_outside
+Transitive closure: 90088 declarations, including 68575 theorems.
+Axioms: #[propext, Quot.sound, Classical.choice]
+From-scratch replay passed for all 8 endpoints and 90088 declarations.

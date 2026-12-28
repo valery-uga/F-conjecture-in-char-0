@@ -1,0 +1,4 @@
+Endpoint ZeroPaper.no_F1_F2_all_places
+Transitive closure: 77072 declarations, including 59483 theorems.
+Axioms: #[propext, Quot.sound, Classical.choice]
+From-scratch replay passed for all 1 endpoints and 77072 declarations.

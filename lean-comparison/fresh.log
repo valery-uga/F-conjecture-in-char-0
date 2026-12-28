@@ -1,0 +1,12 @@
+Endpoint ZeroPaper.borel_coloring_space
+Endpoint ZeroPaper.cleared_height
+Endpoint ZeroPaper.correct_of_F2
+Endpoint ZeroPaper.decompose_of_F2
+Endpoint ZeroPaper.no_F2
+Endpoint ZeroPaper.generator_match
+Endpoint ZeroPaper.no_F1_F2
+Endpoint ZeroPaper.proposition_6_2
+Endpoint ZeroPaper.local_results
+Transitive closure: 77268 declarations, including 59634 theorems.
+Axioms: #[propext, Quot.sound, Classical.choice]
+From-scratch replay passed for all 9 endpoints and 77268 declarations.

@@ -1,0 +1,5 @@
+Endpoint RationalSections.Blocks.upper_arithmetic
+Endpoint RationalSections.Blocks.paper_upper
+Transitive closure: 40903 declarations, including 29957 theorems.
+Axioms: #[propext, Quot.sound, Classical.choice]
+From-scratch replay passed for all 2 endpoints and 40903 declarations.

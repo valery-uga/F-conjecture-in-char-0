@@ -1,0 +1,2 @@
+'RationalSections.Blocks.upper_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalSections.Blocks.paper_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,22 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Rebuilding the geometry and theorem with warnings as errors.
+Checking DenseMaps.lean
+Checking ParameterLine.lean
+Checking CanonicalLine.lean
+Checking Infinity.lean
+Checking RestrictedPartition.lean
+'ZeroMain.active_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroMain.normalize_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CurveClasses.lean
+Checking PullbackDegree.lean
+'ZeroMain.degree_from_sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ModuliFacts.lean
+Checking Families.lean
+Checking Separation.lean
+Checking MainTheorem.lean
+'ZeroMain.c_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroMain.c_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroMain.uniform_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroMain.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PrescribedRoot.lean
+'ZeroMain.theorem_1_1_at_root' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+Checked 294 declarations from 12 modules. Permitted axioms [propext, Classical.choice, Quot.sound].
+Inspected 10 geometric inputs. Their 27347 dependencies exclude [RationalSections.LabelHeight.H,
+ RationalSections.LabelHeight.degreeOf,
+ RationalSections.LabelHeight.decomposed,
+ RationalSections.LabelHeight.Separates,
+ RationalSections.LabelHeight.integral_separator,
+ RationalSections.Localization.numerical_obstruction,
+ ZeroMain.theorem_1_1].

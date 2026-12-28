@@ -1,0 +1,209 @@
+ZeroMain.theorem_1_1.{u} {p : ℕ} (hp : Nat.Prime p) (large : 2 ^ 816 < p) (z : ℕ → RatFunc (CyclotomicField (3 * p) ℚ))
+  (hz : Function.Bijective z) (h₀ : z 0 = 0) (h₁ : z 1 = 1) (h₂ : z 2 = RatFunc.X) :
+  ∃ N,
+    3 ≤ N ∧
+      ∀ m ≥ N,
+        ∀ (L : Type u) [inst : Field L] [IsAlgClosed L] [CharZero L] (σ : CyclotomicField (3 * p) ℚ →+* L)
+          (M : Space L (Fin m)) (G : M.StandardFacts),
+          AlgebraicGeometry.IsClosedImmersion ↑(c σ z ⋯ G) ∧ M.cycle (c σ z ⋯ G) ∉ M.classes.FCone
+ZeroMain.theorem_1_1_at_root.{u} {p : ℕ} (hp : Nat.Prime p) (large : 2 ^ 816 < p)
+  (z : ℕ → RatFunc (RationalSections.OneField.field p)) (hz : Function.Bijective z) (h₀ : z 0 = 0) (h₁ : z 1 = 1)
+  (h₂ : z 2 = RatFunc.X) :
+  ∃ N,
+    3 ≤ N ∧
+      ∀ (L : Type u) [inst : Field L] [IsAlgClosed L] [inst_2 : CharZero L] (ζ : RationalSections.OneField.field p),
+        IsPrimitiveRoot ζ (3 * p) →
+          ∀ (ξ : L),
+            IsPrimitiveRoot ξ (3 * p) →
+              ∃ σ,
+                σ ζ = ξ ∧
+                  ∀ m ≥ N,
+                    ∀ (M : Space L (Fin m)) (a : M.StandardFacts),
+                      have x := fun i => (RationalSections.LabelHeight.mapRatFunc σ.toRingHom) (z ↑i);
+                      (∃! f, M.Realizes x f) ∧
+                        ∀ (f : M.Curve),
+                          M.Realizes x f → AlgebraicGeometry.IsClosedImmersion ↑f ∧ M.cycle f ∉ M.classes.FCone
+ZeroMain.c_spec.{u} {K : Type} [Field K] {L : Type u} [Field L] {m : ℕ} [Infinite L] (σ : K →+* L) (z : ℕ → RatFunc K)
+  (hz : Function.Injective z) {M : Space L (Fin m)} (G : M.StandardFacts) :
+  M.Realizes (fun i => (RationalSections.LabelHeight.mapRatFunc σ) (z ↑i)) (c σ z hz G) ∧
+    ∀ (f : M.Curve), M.Realizes (fun i => (RationalSections.LabelHeight.mapRatFunc σ) (z ↑i)) f → f = c σ z hz G
+ZeroMain.uniform_separation.{u} {p : ℕ} (hp : Nat.Prime p) (large : 2 ^ 816 < p)
+  (z : ℕ → RatFunc (RationalSections.OneField.field p)) (hz : Function.Bijective z) :
+  ∀ᶠ (m : ℕ) in Filter.atTop,
+    ∃ a,
+      ∀ (L : Type u) [inst : Field L] [IsAlgClosed L] [CharZero L] (σ : RationalSections.OneField.field p →+* L)
+        (M : Space L (Fin m)) (G : M.StandardFacts),
+        have D := G.divisor (positions z ⋯ m) a;
+        (∀ (b : RationalSections.LabelHeight.RootedPartition (Fin m)), 0 < D (M.classes.F b)) ∧
+          D (M.cycle (c σ z ⋯ G)) < 0 ∧ M.cycle (c σ z ⋯ G) ∉ M.classes.FCone
+ZeroMain.Space.Retain.on_family.{u, u_1} {K : Type u_1} [Field K] {L : Type u} [Field L] {A : Type} {M : Space L A}
+  {f : M.Curve} {T : RationalSections.LabelHeight.PsiIndex A} (q : M.Retain T) [IsAlgClosed L] [Infinite L]
+  (σ : K →+* L) (y : A → RatFunc K) (hf : M.Realizes (fun i => (RationalSections.LabelHeight.mapRatFunc σ) (y i)) f) :
+  q.num.test (M.cycle f) = RationalSections.LabelHeight.H (Finset.image y ↑T)
+ZeroMain.CurveClasses.Forget.on_F.{u_1, u_2, u_3} {A : Type u_1} {M : CurveClasses A}
+  {T : RationalSections.LabelHeight.PsiIndex A} {R : CurveClasses ↥↑T} (q : M.Forget T R)
+  (c : RationalSections.LabelHeight.RootedPartition A) :
+  q.test (M.F c) = if (fun i => ↑c (some i)) '' ↑↑T = {1, 2, 3} then 1 else 0
+structure ZeroMain.Space.StandardFacts.{u} {L : Type u} [Field L] {A : Type} (M : Space L A) : Type (u + 1)
+number of parameters: 4
+fields:
+  ZeroMain.Space.StandardFacts.extend : M.ExtendsLists
+  ZeroMain.Space.StandardFacts.four : M.FourPoint
+  ZeroMain.Space.StandardFacts.retain : (T : RationalSections.LabelHeight.PsiIndex A) → M.Retain T
+constructor:
+  ZeroMain.Space.StandardFacts.mk.{u} {L : Type u} [Field L] {A : Type} {M : Space L A} (extend : M.ExtendsLists)
+    (four : M.FourPoint) (retain : (T : RationalSections.LabelHeight.PsiIndex A) → M.Retain T) : M.StandardFacts
+structure ZeroMain.Space.{u} (L : Type u) [Field L] (A : Type) : Type (u + 1)
+number of parameters: 3
+fields:
+  ZeroMain.Space.X : AlgebraicGeometry.Scheme
+  ZeroMain.Space.toBase : self.X ⟶ base L
+  ZeroMain.Space.proper : AlgebraicGeometry.IsProper self.toBase
+  ZeroMain.Space.classes : CurveClasses A
+  ZeroMain.Space.smooth : (x : A → L) → Function.Injective x → (base L ⟶ self.X)
+  ZeroMain.Space.smooth_over : ∀ (x : A → L) (h : Function.Injective x),
+      CategoryTheory.CategoryStruct.comp (self.smooth x h) self.toBase = CategoryTheory.CategoryStruct.id (base L)
+  ZeroMain.Space.cycle : { f // CategoryTheory.CategoryStruct.comp f self.toBase = (canonicalLine L).toBase } →
+      self.classes.N₁
+constructor:
+  ZeroMain.Space.mk.{u} {L : Type u} [Field L] {A : Type} (X : AlgebraicGeometry.Scheme) (toBase : X ⟶ base L)
+    (proper : AlgebraicGeometry.IsProper toBase) (classes : CurveClasses A)
+    (smooth : (x : A → L) → Function.Injective x → (base L ⟶ X))
+    (smooth_over :
+      ∀ (x : A → L) (h : Function.Injective x),
+        CategoryTheory.CategoryStruct.comp (smooth x h) toBase = CategoryTheory.CategoryStruct.id (base L))
+    (cycle : { f // CategoryTheory.CategoryStruct.comp f toBase = (canonicalLine L).toBase } → classes.N₁) : Space L A
+def ZeroMain.Space.Realizes.{u} : {L : Type u} →
+  [inst : Field L] → {A : Type} → (M : Space L A) → (A → RatFunc L) → M.Curve → Prop :=
+fun {L} [Field L] {A} M x f =>
+  ∀ᶠ (r : L) in Filter.cofinite,
+    (∀ (i : A), Polynomial.eval₂ (RingHom.id L) r (x i).denom ≠ 0) ∧
+      ∃ (h : Function.Injective fun i => RatFunc.eval (RingHom.id L) r (x i)),
+        CategoryTheory.CategoryStruct.comp ((canonicalLine L).atPoint r) ↑f =
+          M.smooth (fun i => RatFunc.eval (RingHom.id L) r (x i)) h
+def ZeroMain.Space.ExtendsLists.{u} : {L : Type u} → [inst : Field L] → {A : Type} → Space L A → Prop :=
+fun {L} [Field L] {A} M => ∀ (x : A → RatFunc L), Function.Injective x → ∃ f, M.Realizes x f
+structure ZeroMain.Space.FourPoint.{u} {L : Type u} [Field L] {A : Type} (M : Space L A) : Type u
+number of parameters: 4
+fields:
+  ZeroMain.Space.FourPoint.forget : (i j k : A) → i ≠ j → i ≠ k → j ≠ k → (M.X ⟶ P1 L)
+  ZeroMain.Space.FourPoint.over : ∀ (i j k : A) (ij : i ≠ j) (ik : i ≠ k) (jk : j ≠ k),
+      CategoryTheory.CategoryStruct.comp (self.forget i j k ij ik jk) (canonicalLine L).toBase = M.toBase
+  ZeroMain.Space.FourPoint.normalized : ∀ (i j k : A) (ij : i ≠ j) (ik : i ≠ k) (jk : j ≠ k) (x : A → L)
+      (h : Function.Injective x),
+      x i = 0 →
+        x j = 1 →
+          CategoryTheory.CategoryStruct.comp (M.smooth x h) (self.forget i j k ij ik jk) =
+            (canonicalLine L).atPoint (x k)
+constructor:
+  ZeroMain.Space.FourPoint.mk.{u} {L : Type u} [Field L] {A : Type} {M : Space L A}
+    (forget : (i j k : A) → i ≠ j → i ≠ k → j ≠ k → (M.X ⟶ P1 L))
+    (over :
+      ∀ (i j k : A) (ij : i ≠ j) (ik : i ≠ k) (jk : j ≠ k),
+        CategoryTheory.CategoryStruct.comp (forget i j k ij ik jk) (canonicalLine L).toBase = M.toBase)
+    (normalized :
+      ∀ (i j k : A) (ij : i ≠ j) (ik : i ≠ k) (jk : j ≠ k) (x : A → L) (h : Function.Injective x),
+        x i = 0 →
+          x j = 1 →
+            CategoryTheory.CategoryStruct.comp (M.smooth x h) (forget i j k ij ik jk) =
+              (canonicalLine L).atPoint (x k)) :
+    M.FourPoint
+structure ZeroMain.Space.Retain.{u} {L : Type u} [Field L] {A : Type} (M : Space L A)
+  (T : RationalSections.LabelHeight.PsiIndex A) : Type (u + 1)
+number of parameters: 5
+fields:
+  ZeroMain.Space.Retain.target : Space L ↥↑T
+  ZeroMain.Space.Retain.π : M.X ⟶ self.target.X
+  ZeroMain.Space.Retain.over : CategoryTheory.CategoryStruct.comp self.π self.target.toBase = M.toBase
+  ZeroMain.Space.Retain.forget_smooth : ∀ (x : A → L) (h : Function.Injective x),
+      CategoryTheory.CategoryStruct.comp (M.smooth x h) self.π = self.target.smooth (fun i => x ↑i) ⋯
+  ZeroMain.Space.Retain.num : M.classes.Forget T self.target.classes
+  ZeroMain.Space.Retain.functorial : ∀ (f : M.Curve),
+      self.num.push (M.cycle f) = self.target.cycle ⟨CategoryTheory.CategoryStruct.comp (↑f) self.π, ⋯⟩
+  ZeroMain.Space.Retain.kap : self.target.Kapranov
+constructor:
+  ZeroMain.Space.Retain.mk.{u} {L : Type u} [Field L] {A : Type} {M : Space L A}
+    {T : RationalSections.LabelHeight.PsiIndex A} (target : Space L ↥↑T) (π : M.X ⟶ target.X)
+    (over : CategoryTheory.CategoryStruct.comp π target.toBase = M.toBase)
+    (forget_smooth :
+      ∀ (x : A → L) (h : Function.Injective x),
+        CategoryTheory.CategoryStruct.comp (M.smooth x h) π = target.smooth (fun i => x ↑i) ⋯)
+    (num : M.classes.Forget T target.classes)
+    (functorial : ∀ (f : M.Curve), num.push (M.cycle f) = target.cycle ⟨CategoryTheory.CategoryStruct.comp (↑f) π, ⋯⟩)
+    (kap : target.Kapranov) : M.Retain T
+structure ZeroMain.Space.Kapranov.{u} {L : Type u} [Field L] {A : Type} (M : Space L A) : Type (u + 1)
+number of parameters: 4
+fields:
+  ZeroMain.Space.Kapranov.Section : Type u
+  ZeroMain.Space.Kapranov.value : M.Point → self.Section → L
+  ZeroMain.Space.Kapranov.s : A × A → self.Section
+  ZeroMain.Space.Kapranov.generated : ∀ (y : M.Point), ∃ i, self.value y (self.s i) ≠ 0
+  ZeroMain.Space.Kapranov.difference : ∀ (x : A → L) (h : Function.Injective x),
+      ∃ b, b ≠ 0 ∧ ∀ (i : A × A), self.value (M.config x h) (self.s i) = b * (x i.1 - x i.2)
+  ZeroMain.Space.Kapranov.pullback : ∀ (f : M.Curve),
+      ∃ d P,
+        M.classes.psi (M.cycle f) = ↑d ∧
+          (∀ (s : self.Section), (P s).natDegree ≤ d) ∧
+            (∀ (r : L), ∃ b, b ≠ 0 ∧ ∀ (s : self.Section), Polynomial.eval r (P s) = b * self.value (M.atValue f r) s) ∧
+              ∃ b, b ≠ 0 ∧ ∀ (s : self.Section), (P s).coeff d = b * self.value (M.atInfinity f) s
+constructor:
+  ZeroMain.Space.Kapranov.mk.{u} {L : Type u} [Field L] {A : Type} {M : Space L A} (Section : Type u)
+    (value : M.Point → Section → L) (s : A × A → Section) (generated : ∀ (y : M.Point), ∃ i, value y (s i) ≠ 0)
+    (difference :
+      ∀ (x : A → L) (h : Function.Injective x),
+        ∃ b, b ≠ 0 ∧ ∀ (i : A × A), value (M.config x h) (s i) = b * (x i.1 - x i.2))
+    (pullback :
+      ∀ (f : M.Curve),
+        ∃ d P,
+          M.classes.psi (M.cycle f) = ↑d ∧
+            (∀ (s : Section), (P s).natDegree ≤ d) ∧
+              (∀ (r : L), ∃ b, b ≠ 0 ∧ ∀ (s : Section), Polynomial.eval r (P s) = b * value (M.atValue f r) s) ∧
+                ∃ b, b ≠ 0 ∧ ∀ (s : Section), (P s).coeff d = b * value (M.atInfinity f) s) :
+    M.Kapranov
+structure ZeroMain.CurveClasses.{u, u_2} (A : Type u_2) : Type (max (u + 1) u_2)
+number of parameters: 1
+fields:
+  ZeroMain.CurveClasses.N₁ : Type u
+  ZeroMain.CurveClasses.add : AddCommGroup self.N₁
+  ZeroMain.CurveClasses.moduleReal : Module ℝ self.N₁
+  ZeroMain.CurveClasses.F : RationalSections.LabelHeight.RootedPartition A → self.N₁
+  ZeroMain.CurveClasses.psi : self.N₁ →ₗ[ℝ] ℝ
+  ZeroMain.CurveClasses.psi_F : ∀ (c : RationalSections.LabelHeight.RootedPartition A),
+      self.psi (self.F c) = if rootSingleton c then 1 else 0
+constructor:
+  ZeroMain.CurveClasses.mk.{u, u_2} {A : Type u_2} (N₁ : Type u) [add : AddCommGroup N₁] [moduleReal : Module ℝ N₁]
+    (F : RationalSections.LabelHeight.RootedPartition A → N₁) (psi : N₁ →ₗ[ℝ] ℝ)
+    (psi_F : ∀ (c : RationalSections.LabelHeight.RootedPartition A), psi (F c) = if rootSingleton c then 1 else 0) :
+    CurveClasses A
+structure ZeroMain.CurveClasses.Forget.{u_1, u_2, u_3} {A : Type u_1} (M : CurveClasses A)
+  (T : RationalSections.LabelHeight.PsiIndex A) (R : CurveClasses ↥↑T) : Type (max u_2 u_3)
+number of parameters: 4
+fields:
+  ZeroMain.CurveClasses.Forget.push : M.N₁ →ₗ[ℝ] R.N₁
+  ZeroMain.CurveClasses.Forget.survives : ∀ (c : RationalSections.LabelHeight.RootedPartition A)
+      (h : Function.Surjective (restrictColors c T)), self.push (M.F c) = R.F (restricted c T h)
+  ZeroMain.CurveClasses.Forget.contracts : ∀ (c : RationalSections.LabelHeight.RootedPartition A),
+      ¬Function.Surjective (restrictColors c T) → self.push (M.F c) = 0
+constructor:
+  ZeroMain.CurveClasses.Forget.mk.{u_1, u_2, u_3} {A : Type u_1} {M : CurveClasses A}
+    {T : RationalSections.LabelHeight.PsiIndex A} {R : CurveClasses ↥↑T} (push : M.N₁ →ₗ[ℝ] R.N₁)
+    (survives :
+      ∀ (c : RationalSections.LabelHeight.RootedPartition A) (h : Function.Surjective (restrictColors c T)),
+        push (M.F c) = R.F (restricted c T h))
+    (contracts :
+      ∀ (c : RationalSections.LabelHeight.RootedPartition A),
+        ¬Function.Surjective (restrictColors c T) → push (M.F c) = 0) :
+    M.Forget T R
+def ZeroMain.CurveClasses.FCone.{u_1, u_2} : {A : Type u_1} → (M : CurveClasses A) → PointedCone ℝ M.N₁ :=
+fun {A} M => PointedCone.hull ℝ (Set.range M.F)
+def ZeroMain.c.{u} : {K : Type} →
+  [inst : Field K] →
+    {L : Type u} →
+      [inst_1 : Field L] →
+        {m : ℕ} →
+          (K →+* L) → (z : ℕ → RatFunc K) → Function.Injective z → {M : Space L (Fin m)} → M.StandardFacts → M.Curve :=
+fun {K} [Field K] {L} [Field L] {m} σ z hz {M} G => ⋯.choose
+def ZeroMain.P1.{u} : (L : Type u) → [Field L] → AlgebraicGeometry.Scheme :=
+fun L [Field L] => AlgebraicGeometry.Proj (MvPolynomial.homogeneousSubmodule (Fin 2) L)
+'ZeroMain.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZeroMain.theorem_1_1_at_root' depends on axioms: [propext, Classical.choice, Quot.sound]
