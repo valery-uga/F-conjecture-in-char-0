@@ -39,6 +39,54 @@ lake env sh ../lean-comparison/check.sh /path/to/build
 
 This command reuses the compiled `FullProof.olean`, compiles the six comparison modules in a separate temporary directory, and checks the dependencies of both proofs.
 
+### Replaying the comparison proofs
+
+To replay all 18 comparison results, stay in `lean-main`. Replace the two paths below with the directories that `verify.sh` prints after `Build and logs in` and `check.sh` prints after `Comparison build in`. Run the setup and one of the two replay commands in the same shell.
+
+```sh
+build='/path/printed/after/Build and logs in'
+comparison='/path/printed/after/Comparison build in'
+replay=$(mktemp)
+cat > "$replay" <<'SH'
+#!/bin/sh
+# Run from lean-main using "lake env sh" with the build paths from the README.
+# $1 = main build, $2 = comparison build, $3 = optional Lean4Lean executable.
+set -eu
+build=${1:?Supply the directory printed by verify.sh}
+comparison=${2:?Supply the directory printed by check.sh}
+test -s "$build/FullProof.olean"
+test -s "$comparison/PaperConclusion.olean"
+export LEAN_PATH="$comparison:$build:${LEAN_PATH:?Run under lake env}"
+export LEAN_NUM_THREADS=1
+modules=ZeroPaper,PaperDensity,PaperUpper,PaperDirections,PaperLocalisation,PaperConclusion
+
+# Read only theorem names from the archived logs. Each checker computes and
+# replays their full set of dependencies from the newly compiled modules.
+second=${3:-}
+set -- $(awk '$1 == "Endpoint" {print $2}' \
+  ../lean-comparison/fresh.log ../lean-comparison/*.fresh.log)
+[ "$#" -eq 18 ] || { echo "Expected 18 theorems" >&2; exit 1; }
+if [ -n "$second" ]; then
+  "$second" "$modules" "$@"
+fi
+lean -j1 -M 9000 --run FromScratch.lean "$modules" "$@"
+SH
+```
+
+To replay the proofs with **Lean alone**, run
+
+```sh
+lake env sh "$replay" "$build" "$comparison"
+```
+
+To use **both Lean4Lean and Lean**, follow the [optional second checker instructions](lean-main/README.md#optional-second-checker) through `lake build second`. If you already built the checker, reuse the value of `d` from that step. Then run
+
+```sh
+lake env sh "$replay" "$build" "$comparison" "$d/lean4lean/.lake/build/bin/second"
+```
+
+The script reads only the theorem names from the archived logs. Each checker replays the proofs from the newly compiled modules. The archived logs report results by module. This combined run counts shared dependencies once and checks 77,316 declarations across the 18 results.
+
 ## Verification records
 
 The [Lean replay](lean-main/fresh.log) and the [Lean4Lean replay](lean-main/second.log) cover 90,088 declarations for the eight main results. The only axioms reported are `propext`, `Classical.choice`, and `Quot.sound`. See the [instructions for the optional second checker](lean-main/README.md#optional-second-checker). The comparison directory contains separate replay logs for the [first proof](lean-comparison/fresh.log) and the [second proof](lean-comparison/PaperConclusion.fresh.log).
