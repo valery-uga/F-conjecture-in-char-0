@@ -1,0 +1,7 @@
+## Last archived verification
+
+The snapshot has 1296 new Lean modules (123,858 lines) and 13 prior modules (85,976 lines). The import closure of Result contains 1298 modules. All 1309 source modules compiled with warnings treated as errors. The three small executable examples passed. A trust-level-zero Lean kernel replay covered 21,418 project theorem endpoints and 123,789 transitive declarations. The only core axioms in the replay were propext, Classical.choice and Quot.sound. See audit/replay.log, audit/result.log and modules.tsv in F-concrete-lean. These checks include the proof of the exact numerical sign, with no hypotheses, and the geometric conclusion given the standard moduli-space inputs.
+
+The earlier project modules were rebuilt from source first and their objects checked against the earlier project's recorded hashes. The subsequent source check compiled every new module. Incremental checks reused an object only after comparison with its recorded hash and the hash of its source and local import graph. The replay check then loaded the complete set, traversed every project's theorem declarations and rebuilt their proof dependencies in an empty kernel environment. A fresh run of verify.py requires no project objects or logs from this machine.
+
+The supplied object digests record one local build on macOS with Lean 4.33.1. They are for provenance. Builds on other systems can produce different object digests. SHA256SUMS in the package root covers the distributed files.

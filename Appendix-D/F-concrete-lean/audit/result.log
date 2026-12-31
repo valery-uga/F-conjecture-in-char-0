@@ -1,0 +1,47 @@
+'ConcreteF.checkProposed_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.fixed_not_decomposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.fixed_minor_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.complex_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+checkProposed_true : checkProposed = true
+fixed_not_decomposed : ¬decomposed fixedLabels
+fixed_minor_positive : 0 < minorTotal fixedLabels
+@verified : ∀ {L : Type u_1} [inst : Field L] [IsAlgClosed L] [CharZero L] {ξ : L},
+  IsPrimitiveRoot ξ (3 * primeP) → ∀ (M : Space L Labels) (G : M.StandardFacts), Verified ξ M G
+@counterexample : ∀ {L : Type u_1} [inst : Field L] [IsAlgClosed L] [CharZero L] {ξ : L},
+  IsPrimitiveRoot ξ (3 * primeP) →
+    ∀ (M : Space L Labels) (G : M.StandardFacts),
+      Fintype.card (Option Labels) = marksN ∧
+        Function.Injective (mark ξ dimD radius) ∧
+          (∃! f, M.Realizes (mark ξ dimD radius) f) ∧
+            ∀ (f : M.Curve),
+              M.Realizes (mark ξ dimD radius) f →
+                (∃ π, ↑f ≫ π = 𝟙 (P1 L) ∧ IsClosedImmersion ↑f) ∧
+                  (∀ (c : RootedPartition Labels), 0 ≤ (D M G) (M.classes.F c)) ∧
+                    (D M G) (M.cycle f) = -↑(minorTotal fixedLabels) ∧
+                      (D M G) (M.cycle f) < 0 ∧
+                        (∀ (c : RootedPartition Labels), 0 ≤ (D₁ M G) (M.classes.F c)) ∧
+                          (D₁ M G) (M.cycle f) = -1 ∧ M.cycle f ∉ M.classes.FCone
+complex_counterexample : ∀ (model : Space ℂ Labels) (facts : model.StandardFacts),
+  Verified (Complex.exp (2 * ↑Real.pi * Complex.I / ↑(3 * primeP))) model facts
+'ConcreteF.verification_from_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.verification_from_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.verification_from_groups' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.verification_from_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.verification_from_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.verification_from_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.verification_from_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.verification_from_observations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.verification_from_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.verification_from_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.verification_from_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.verification_from_problem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.verification_from_frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.verification_from_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.verification_from_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.verification_from_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.verification_from_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.exact_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.verification_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConcreteF.conditional_verification' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,85 @@
+import TagMenu
+
+/-! Sum over the good triples of the child plane using the same final family. -/
+open scoped Classical
+open RationalSections.LabelHeight
+open ConcreteF.Final ConcreteF.Physical ConcreteF.TriEnergy ConcreteF.Motions
+open ConcreteF.TriEnergy.Residual.FixedField (sites)
+open ConcreteF.LinearChild (Menu loss pos top count_at active good selected short frameOf)
+open ConcreteF.Pencil (frame frameRow frame_mass frame_wt)
+open ConcreteF.SecondChart (gT)
+open ExplicitCurve (H E P Size count)
+noncomputable section
+namespace ConcreteF.Windows.Regular
+set_option maxHeartbeats 1100000
+set_option maxRecDepth 4600
+attribute [local irreducible] ConcreteF.primeP ConcreteF.dimD
+variable {T : Table Ground} {h : RatFunc Ground} {p x b j : ℕ} {η : ℝ}
+    {B : T.Active → Prop} {m : Posn Ground}
+
+def advance (p : ℕ) := jump 105 (stage p)
+def afterChild (p : ℕ) := P (jump 135 (advance p))
+
+theorem step_le (big : primeP ≤ p) : p+9 ≤ advance p :=
+  (SecondChart.plus_nine (p100 big)).trans
+    ((P_le_jump 3 _).trans ((jump 105).grows _))
+
+theorem step_price (p : ℕ) : advance p ≤ jump 106 p :=
+  jump_comp (by decide) (by decide)
+
+theorem menu_count (big : primeP ≤ p) (le : p ≤ x) (start : advance x ≤ b) :
+    Fintype.card (Menu p) ≤ count b :=
+  ((count_at big le).trans ((jump_order (by decide : 1 ≤ 3) x).trans
+    (((jump 105).grows _).trans start))).trans ((Nat.le_succ _).trans (ExplicitCurve.count_ge _))
+
+theorem named_child (core : Envelope T) (sm : small omegaK actionDepth m)
+    (big : primeP ≤ p) (le : advance p ≤ b) (paid : b ≤ actionDepth)
+    (sub : ∀ i, B i → Cert (plane p) (T.colors i))
+    (hor : ∀ i, B i → childAt (frame T m) p (frameRow T m i))
+    (nz : h ≠ 0) (lin : isSection h) (dir : h ∈ opSet omegaK p) (he : loss b ≤ η)
+    (k : Menu p) :
+    Delayed T (fun i => B i ∧ active (frame T m) k (frameRow T m i)) h 1100 b
+      (planeOut (advance p)) (75*loss (stage p)) η := by
+  have pp := step_le big
+  have up : p ≤ advance p := (Nat.le_add_right _ _).trans pp
+  have hp := big.trans up
+  have high : primeP ≤ stage p := big.trans ((jump 3).grows _)
+  by_cases ok : good k
+  · let A := fun i => B i ∧ active (frame T m) k (frameRow T m i) ∧
+      LinearChild.shared (frame T m) (advance p) (frameOf k) (frameRow T m i)
+    have inc (i) (e : A i) : bothAt (frame T m) (advance p) (gT ok) (frameRow T m i) := by
+      have sh := e.2.2
+      rw [selected k ok] at sh
+      exact ⟨⟨(hor i e.1).1,sh.1⟩,e.2.1.2.normalized,sh.2⟩
+    have d := plane_branch core sm hp le_rfl le
+      (by omega : p+7 ≤ advance p) ok (short _ le_rfl) (short _ le_rfl) (short _ le_rfl)
+      (B:=A) (fun i e => (sub i e.1).mono (plane_mono up)) inc nz lin (opSet_mono _ up dir) he
+    have bad := LinearChild.branch (core.charts.frame m sm) high ((jump 3).grows _)
+      (jump_order (by decide : 104 ≤ 105) (stage p)) (le.trans paid) k
+    rw [← frame_mass] at bad
+    have slow : loss (advance p) ≤ loss (stage p) := WordEst.inv_mono (p100 high) ((jump 105).grows _)
+    refine (d.enlarge (B:=fun i => B i ∧ active (frame T m) k (frameRow T m i))
+      ((mass_mono T.wt_nn ?_).trans bad)).relax le_rfl (by linarith only [slow])
+    exact fun _ e => ⟨e.1.2,fun yes => e.2 ⟨e.1.1,e.1.2,yes⟩⟩
+  exact void_supply (fun _ e => ok e.2.2.1) (mul_nonneg (by norm_num) (pos high).le)
+
+theorem on_child (core : Envelope T) (sm : small omegaK actionDepth m)
+    (big : primeP ≤ p) (le : advance p ≤ b) (paid : b ≤ actionDepth)
+    (sub : ∀ i, B i → Cert (plane p) (T.colors i))
+    (hor : ∀ i, B i → childAt (frame T m) p (frameRow T m i))
+    (nz : h ≠ 0) (lin : isSection h) (dir : h ∈ opSet omegaK p) (he : loss b ≤ η) :
+    Delayed T B h 1101 b (loss (afterChild p)) (loss p) η := by
+  let _ := LinearChild.populated p
+  have bound := (step_le big).trans (le.trans paid)
+  have hi := big.trans ((Nat.le_add_right _ _).trans ((step_le big).trans le))
+  have level : jump 1 p ≤ jump 135 (advance p) := (jump_order (by decide : 1 ≤ 3) p).trans
+    (((jump 105).grows _).trans ((jump 135).grows _))
+  refine (collect (B:=B) (named_child core sm big le paid sub hor nz lin dir he)
+    hi (menu_count big le_rfl le) ?_).relax (menu_level big le_rfl level) (menu_error big le_rfl)
+  intro i wt hit
+  obtain ⟨k,hk⟩ := LinearChild.choose (core.charts.frame m sm) bound (frameRow T m i)
+    (by rwa [frame_wt]) (hor i hit).2
+  exact ⟨k,hit,hk⟩
+
+#print axioms on_child
+end ConcreteF.Windows.Regular

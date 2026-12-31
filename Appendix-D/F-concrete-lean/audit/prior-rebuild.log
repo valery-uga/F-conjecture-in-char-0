@@ -1,0 +1,27 @@
+051751 start FullProof
+053000 start DenseMaps
+053023 start ParameterLine
+053026 start CanonicalLine
+053030 start Infinity
+053034 start RestrictedPartition
+053038 start CurveClasses
+053042 start PullbackDegree
+053046 start ModuliFacts
+053050 start Families
+053054 start Separation
+053057 start MainTheorem
+053101 start PrescribedRoot
+Original 13 modules compiled from source.
+CanonicalLine.olean: OK
+CurveClasses.olean: OK
+DenseMaps.olean: OK
+Families.olean: OK
+FullProof.olean: OK
+Infinity.olean: OK
+MainTheorem.olean: OK
+ModuliFacts.olean: OK
+ParameterLine.olean: OK
+PrescribedRoot.olean: OK
+PullbackDegree.olean: OK
+RestrictedPartition.olean: OK
+Separation.olean: OK

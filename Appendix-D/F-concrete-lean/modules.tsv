@@ -1,0 +1,1310 @@
+module	file	lines	used_for_result	direct_local_imports
+AdaptiveChart	src/AdaptiveChart.lean	106	yes	ResidualEarly
+AlignedWindows	src/AlignedWindows.lean	99	yes	Alignment
+Alignment	src/Alignment.lean	157	yes	StarsCert, VecClipConsistentPlaces, WindowsProof
+AlignmentRates	src/AlignmentRates.lean	112	yes	AlignedWindows, VecClipRates
+ArchActivity	src/ArchActivity.lean	97	yes	ArchSecond
+ArchAlign	src/ArchAlign.lean	94	yes	ArchConflict
+ArchCall	src/ArchCall.lean	95	yes	ArchObserve
+ArchCandidates	src/ArchCandidates.lean	93	yes	ArchMissing
+ArchChange	src/ArchChange.lean	75	yes	ArchPrecision
+ArchConflict	src/ArchConflict.lean	80	yes	ArchCall
+ArchContract	src/ArchContract.lean	60	yes	ArchScalar
+ArchCoords	src/ArchCoords.lean	93	yes	ArchTranslate
+ArchFees	src/ArchFees.lean	105	yes	WalkEliminate
+ArchFinish	src/ArchFinish.lean	92	yes	ArchRecords
+ArchFirst	src/ArchFirst.lean	103	yes	ArchSchedule
+ArchLines	src/ArchLines.lean	73	yes	ArchTriangle
+ArchMean	src/ArchMean.lean	78	yes	ArchQuiet
+ArchMissing	src/ArchMissing.lean	74	yes	ArchOffered
+ArchObserve	src/ArchObserve.lean	66	yes	ArchOne
+ArchOffered	src/ArchOffered.lean	82	yes	ArchVector
+ArchOne	src/ArchOne.lean	73	yes	ArchProfiles
+ArchPath	src/ArchPath.lean	90	yes	ArchFirst
+ArchPrecision	src/ArchPrecision.lean	76	yes	ArchCoords
+ArchProfiles	src/ArchProfiles.lean	71	yes	FourShared
+ArchQuiet	src/ArchQuiet.lean	78	yes	ArchRat
+ArchRat	src/ArchRat.lean	78	yes	ArchChange
+ArchRecords	src/ArchRecords.lean	104	yes	ArchThird
+ArchRectangle	src/ArchRectangle.lean	85	yes	ArchMean
+ArchSample	src/ArchSample.lean	75	yes	ArchTwo
+ArchScalar	src/ArchScalar.lean	71	yes	ArchSample
+ArchSchedule	src/ArchSchedule.lean	106	yes	ArchFees
+ArchSecond	src/ArchSecond.lean	89	yes	ArchPath
+ArchThird	src/ArchThird.lean	102	yes	ArchActivity
+ArchTranslate	src/ArchTranslate.lean	92	yes	ArchAlign
+ArchTriangle	src/ArchTriangle.lean	83	yes	ArchRectangle
+ArchTwo	src/ArchTwo.lean	78	yes	ArchLines
+ArchVector	src/ArchVector.lean	71	yes	ArchContract
+BranchCover	src/BranchCover.lean	130	yes	BranchLists
+BranchGeometry	src/BranchGeometry.lean	111	yes	Readings, WeakExclusion
+BranchLists	src/BranchLists.lean	101	yes	BranchGeometry
+BranchRoute	src/BranchRoute.lean	128	yes	DoubleCover
+CRT	src/CRT.lean	103	yes	CRTProduct, CRTSmall, Prime
+CRTApprox	src/CRTApprox.lean	98	yes	CRTApproxFinite
+CRTApproxData	src/CRTApproxData.lean	107	yes	CRTArch, CRTNorm
+CRTApproxFinite	src/CRTApproxFinite.lean	105	yes	CRTApproxData
+CRTArch	src/CRTArch.lean	117	yes	CRTFourier
+CRTArithmetic	src/CRTArithmetic.lean	87	yes	Growth
+CRTControlled	src/CRTControlled.lean	122	yes	CRTSupport, CRTWeak
+CRTDepth	src/CRTDepth.lean	107	yes	CRTArithmetic, CRTControlled, ChartNetSize
+CRTFourier	src/CRTFourier.lean	119	yes	CRT
+CRTHeight	src/CRTHeight.lean	123	yes	CRTNorm, MarksBudget
+CRTJoint	src/CRTJoint.lean	108	yes	CRTNorm, FROddLift, LocalEightJoint
+CRTLattice	src/CRTLattice.lean	136	yes	CRTLatticeFinite
+CRTLatticeArch	src/CRTLatticeArch.lean	154	yes	CRTLatticeSupport
+CRTLatticeAtlas	src/CRTLatticeAtlas.lean	57	yes	CRTLatticeMeasure, ResidualCells
+CRTLatticeBasis	src/CRTLatticeBasis.lean	127	yes	CRTDepth
+CRTLatticeBatch	src/CRTLatticeBatch.lean	163	yes	CRTLatticeRelative, ResidualBatch
+CRTLatticeBound	src/CRTLatticeBound.lean	83	yes	CRTLatticeArch
+CRTLatticeBounds	src/CRTLatticeBounds.lean	134	yes	CRTLatticeCommon
+CRTLatticeBox	src/CRTLatticeBox.lean	87	yes	CRTLatticeError, ResidualProductPrincipal
+CRTLatticeBranch	src/CRTLatticeBranch.lean	131	yes	CRTLatticeSchedule, VecTreeBuild
+CRTLatticeChecks	src/CRTLatticeChecks.lean	115	yes	CRTLatticeGrid, CRTLatticePadCost, ResidualDesign, ResidualPrice
+CRTLatticeClock	src/CRTLatticeClock.lean	137	yes	ResidualSchedule
+CRTLatticeCommon	src/CRTLatticeCommon.lean	62	yes	CRTLatticeGenerators
+CRTLatticeComplex	src/CRTLatticeComplex.lean	77	yes	CRTLatticeBound
+CRTLatticeCovariant	src/CRTLatticeCovariant.lean	145	yes	CRTLatticeReady
+CRTLatticeCover	src/CRTLatticeCover.lean	137	yes	CRTLatticeReady
+CRTLatticeDepth	src/CRTLatticeDepth.lean	129	yes	CRTLattice
+CRTLatticeError	src/CRTLatticeError.lean	76	yes	CRTLatticeScale
+CRTLatticeFinite	src/CRTLatticeFinite.lean	136	yes	CRTLatticeBasis
+CRTLatticeFull	src/CRTLatticeFull.lean	129	yes	CRTLatticeComplex
+CRTLatticeGenerators	src/CRTLatticeGenerators.lean	136	yes	CRTLatticeChecks
+CRTLatticeGrid	src/CRTLatticeGrid.lean	84	yes	CRTLatticeGridStep
+CRTLatticeGridStep	src/CRTLatticeGridStep.lean	118	yes	CRTLatticeModelCost
+CRTLatticeMeasure	src/CRTLatticeMeasure.lean	108	yes	CRTLatticeFull
+CRTLatticeMesh	src/CRTLatticeMesh.lean	114	yes	CRTLatticeBox, CRTLatticeCover, ResidualProductMesh
+CRTLatticeMeshBounds	src/CRTLatticeMeshBounds.lean	137	yes	CRTLatticeMesh
+CRTLatticeModel	src/CRTLatticeModel.lean	143	yes	CRTLatticeMeshBounds
+CRTLatticeModelCost	src/CRTLatticeModelCost.lean	126	yes	CRTLatticeModel
+CRTLatticeModulus	src/CRTLatticeModulus.lean	130	yes	CRTLatticeMeasure
+CRTLatticePad	src/CRTLatticePad.lean	124	yes	CRTLatticeModelCost, ResidualPad
+CRTLatticePadCost	src/CRTLatticePadCost.lean	114	yes	CRTLatticePad
+CRTLatticePlan	src/CRTLatticePlan.lean	84	yes	CRTLatticePlanLengths
+CRTLatticePlanData	src/CRTLatticePlanData.lean	24	yes	CRTLatticeTree, ResidualWindow
+CRTLatticePlanLengths	src/CRTLatticePlanLengths.lean	111	yes	CRTLatticePlanData
+CRTLatticeProduct	src/CRTLatticeProduct.lean	112	yes	CRTLatticeBranch, CRTLatticeTreeCost
+CRTLatticeReady	src/CRTLatticeReady.lean	62	yes	CRTLatticeAtlas, CRTLatticeModulus
+CRTLatticeRelative	src/CRTLatticeRelative.lean	86	yes	CRTLatticeBounds
+CRTLatticeSample	src/CRTLatticeSample.lean	94	yes	CRTLatticeCovariant
+CRTLatticeScale	src/CRTLatticeScale.lean	68	yes	CRTLatticeSample, ResidualRealize
+CRTLatticeSchedule	src/CRTLatticeSchedule.lean	118	yes	CRTLatticeClock
+CRTLatticeSupport	src/CRTLatticeSupport.lean	45	yes	CRTLatticeDepth
+CRTLatticeTree	src/CRTLatticeTree.lean	134	yes	CRTLatticeProduct
+CRTLatticeTreeCost	src/CRTLatticeTreeCost.lean	82	yes	CRTLatticeSchedule
+CRTNorm	src/CRTNorm.lean	103	yes	CRT, LocalHesseLift
+CRTProduct	src/CRTProduct.lean	89	yes	CRTQuotient
+CRTQuotient	src/CRTQuotient.lean	131	yes	FRAvg
+CRTScalar	src/CRTScalar.lean	149	yes	CRTHeight, MarksBudgetFixed
+CRTSmall	src/CRTSmall.lean	122	yes	LocalEightLift
+CRTSupport	src/CRTSupport.lean	86	yes	CRTScalar
+CRTWeak	src/CRTWeak.lean	128	yes	CRTApprox, Family, MarksClear
+CanonicalLine	prior/CanonicalLine.lean	147	yes	ParameterLine
+ChartCert	src/ChartCert.lean	204	yes	FolnerBridgeCert, LocalEightArrayLines
+ChartCertRows	src/ChartCertRows.lean	101	yes	ChartCert
+ChartColor	src/ChartColor.lean	141	yes	ChartOps, LocalEightRules
+ChartDefs	src/ChartDefs.lean	229	yes	MainTheorem
+ChartJoint	src/ChartJoint.lean	95	yes	ChartSelection, ChartTable, CommonDraw
+ChartMaps	src/ChartMaps.lean	159	yes	ChartDefs
+ChartNet	src/ChartNet.lean	112	yes	ChartNetNorm, ChartNetOps
+ChartNetBudget	src/ChartNetBudget.lean	79	yes	ChartNetDepth, Depth
+ChartNetDefs	src/ChartNetDefs.lean	141	yes	CRTJoint, ChartTable
+ChartNetDepth	src/ChartNetDepth.lean	146	yes	ChartNetJoint, ChartNetSize
+ChartNetJoint	src/ChartNetJoint.lean	240	yes	ChartJoint, ChartNet
+ChartNetNorm	src/ChartNetNorm.lean	133	yes	ChartNetRed
+ChartNetOps	src/ChartNetOps.lean	114	yes	ChartNetDefs
+ChartNetRed	src/ChartNetRed.lean	148	yes	ChartNetDefs, LocalHesseCRT
+ChartNetSize	src/ChartNetSize.lean	32	yes	CRTScalar
+ChartNetStage	src/ChartNetStage.lean	79	yes	ChartNetBudget, Stage
+ChartOps	src/ChartOps.lean	191	yes	ChartPlanes, MarksOps
+ChartPlanes	src/ChartPlanes.lean	152	yes	ChartMaps
+ChartSelection	src/ChartSelection.lean	99	yes	ChartColor, FROddLift, LocalHessePole
+ChartTable	src/ChartTable.lean	166	yes	ChartColor, Table
+ChildBase	src/ChildBase.lean	57	yes	ChildBaseGlue, ChildBaseRay
+ChildBaseAffine	src/ChildBaseAffine.lean	49	yes	ChildBase
+ChildBaseAverage	src/ChildBaseAverage.lean	156	yes	ChildMotion, TwoCenterAverage
+ChildBaseDefs	src/ChildBaseDefs.lean	124	yes	ChildMotion, LoneDilateWindow, Plateau, RayLawScalar, TwoCenterCost
+ChildBaseGlue	src/ChildBaseGlue.lean	127	yes	ChildBaseAverage, TwoCenterCost, VecClipDisjoint, VecClipTwo
+ChildBaseRay	src/ChildBaseRay.lean	93	yes	ChildBaseDefs
+ChildMarkers	src/ChildMarkers.lean	75	yes	ChildSamples
+ChildMotion	src/ChildMotion.lean	58	yes	Table
+ChildMotionChart	src/ChildMotionChart.lean	60	yes	ChildMotion, FRMomEnergyTransport
+ChildMotionDefs	src/ChildMotionDefs.lean	58	yes	ChildMotionChart, PencilAlgebra, VecTreeMatch
+ChildMotionPair	src/ChildMotionPair.lean	72	yes	ChildMotionDefs, JointWindow
+ChildOff	src/ChildOff.lean	89	yes	ChildParent, ChildRoom, InvariantScale
+ChildParent	src/ChildParent.lean	87	yes	ChildPrice
+ChildPlane	src/ChildPlane.lean	92	yes	ChildBase, ChildOff, ChildSideApplied, LocalGeometry
+ChildPrice	src/ChildPrice.lean	111	yes	ChildMarkers, ChildMotionChart, ChildSidePrep
+ChildRoom	src/ChildRoom.lean	68	yes	ChildSideDefs, RegularBound
+ChildSamples	src/ChildSamples.lean	113	yes	RegularRates, VecClipRecurrence
+ChildSide	src/ChildSide.lean	122	yes	ChildMarkers, ChildMotionPair, ChildSideMove
+ChildSideApplied	src/ChildSideApplied.lean	53	yes	ChildParent, ChildRoom, ChildSide
+ChildSideCount	src/ChildSideCount.lean	117	yes	JointCombine, NetAccounting, VecClipRecurrence
+ChildSideDefs	src/ChildSideDefs.lean	23	yes	ChildSamples
+ChildSideMove	src/ChildSideMove.lean	88	yes	ChildMotionDefs, ChildSidePrep
+ChildSidePrep	src/ChildSidePrep.lean	83	yes	ChildSideCount, ChildSideDefs, PencilTrianglesFrame
+Cofactor	src/Cofactor.lean	91	yes	CofactorRay
+CofactorCompute	src/CofactorCompute.lean	56	no	CofactorOrder
+CofactorDefs	src/CofactorDefs.lean	62	yes	CofactorVertex
+CofactorOrder	src/CofactorOrder.lean	115	yes	Cofactor
+CofactorRay	src/CofactorRay.lean	157	yes	CofactorDefs
+CofactorVertex	src/CofactorVertex.lean	206	yes	
+ColorActive	src/ColorActive.lean	49	yes	ColorNet
+ColorBall	src/ColorBall.lean	75	yes	ColorCharge
+ColorBoundary	src/ColorBoundary.lean	53	yes	ColorReassign
+ColorCharge	src/ColorCharge.lean	81	yes	ColorCombine
+ColorCombine	src/ColorCombine.lean	60	yes	ColorSurvive
+ColorConflict	src/ColorConflict.lean	49	yes	ColorShift
+ColorInput	src/ColorInput.lean	103	yes	TagFinalStage
+ColorMenu	src/ColorMenu.lean	77	yes	ColorVertex
+ColorNet	src/ColorNet.lean	54	yes	ColorReduction
+ColorPoint	src/ColorPoint.lean	68	yes	ColorActive
+ColorReassign	src/ColorReassign.lean	40	yes	ColorRetag
+ColorReduction	src/ColorReduction.lean	66	yes	ColorInput
+ColorRefresh	src/ColorRefresh.lean	61	yes	ColorConflict
+ColorRetag	src/ColorRetag.lean	44	yes	ColorRefresh
+ColorShift	src/ColorShift.lean	69	yes	ColorPoint
+ColorSurvive	src/ColorSurvive.lean	57	yes	ColorBoundary
+ColorTiming	src/ColorTiming.lean	77	yes	ColorBall
+ColorTriple	src/ColorTriple.lean	67	yes	ColorTiming
+ColorVertex	src/ColorVertex.lean	50	yes	ColorTriple
+CommonDraw	src/CommonDraw.lean	117	yes	FROddJoint, LocalHesseJoint
+Comparison	src/Comparison.lean	111	no	ExactTestsRun
+ConfineCollect	src/ConfineCollect.lean	90	yes	ConfineFamily
+ConfineCommon	src/ConfineCommon.lean	130	yes	ConfineJoint
+ConfineEnergy	src/ConfineEnergy.lean	77	yes	ConfineEnergyMove
+ConfineEnergyBridge	src/ConfineEnergyBridge.lean	82	yes	ConfineEnergyLift, VecTreePair
+ConfineEnergyChart	src/ConfineEnergyChart.lean	114	yes	ConfineEnergyFan, TwoCenterDefs
+ConfineEnergyEmbed	src/ConfineEnergyEmbed.lean	112	yes	ConfineEnergy, VecTreeRows
+ConfineEnergyFan	src/ConfineEnergyFan.lean	85	yes	ConfineEnergyLower, StarsLone
+ConfineEnergyLift	src/ConfineEnergyLift.lean	103	yes	ConfineEnergyEmbed
+ConfineEnergyLine	src/ConfineEnergyLine.lean	53	yes	ConfineEnergySides
+ConfineEnergyLower	src/ConfineEnergyLower.lean	98	yes	ConfineEnergySample
+ConfineEnergyMove	src/ConfineEnergyMove.lean	124	yes	ConfineEnergyChart
+ConfineEnergySample	src/ConfineEnergySample.lean	118	yes	FRMomEnergyPair
+ConfineEnergySelect	src/ConfineEnergySelect.lean	84	yes	ConfineEnergyBridge
+ConfineEnergySides	src/ConfineEnergySides.lean	88	yes	ConfineEnergySelect, ResidualSides
+ConfineFamily	src/ConfineFamily.lean	106	yes	ConfineWindow
+ConfineFour	src/ConfineFour.lean	139	yes	ConfineCommon
+ConfineJoint	src/ConfineJoint.lean	110	yes	SupportSeed
+ConfineRates	src/ConfineRates.lean	87	yes	ConfineFour
+ConfineWindow	src/ConfineWindow.lean	88	yes	ConfineRates
+CrossedAxis	src/CrossedAxis.lean	77	yes	QuadraticExclusion
+CrossedChild	src/CrossedChild.lean	67	yes	CrossedReturn
+CrossedLine	src/CrossedLine.lean	96	yes	CrossedRate
+CrossedRate	src/CrossedRate.lean	75	yes	CrossedAxis
+CrossedReturn	src/CrossedReturn.lean	57	yes	CrossedLine
+CurveClasses	prior/CurveClasses.lean	84	yes	RestrictedPartition
+Cycle	src/Cycle.lean	193	no	LocalEight
+DenseMaps	prior/DenseMaps.lean	41	yes	
+Depth	src/Depth.lean	88	yes	MarksBudgetDepth
+DoubleCover	src/DoubleCover.lean	118	yes	BranchCover, DoubleSelection, MoveVertexSecond
+DoubleSelection	src/DoubleSelection.lean	91	yes	MoveVertexCover, ThirdComplete
+ExactHeight	src/ExactHeight.lean	112	yes	ExactHeightData
+ExactHeightCoeff	src/ExactHeightCoeff.lean	204	yes	MarksBounds
+ExactHeightData	src/ExactHeightData.lean	52	yes	ExactHeightGCD, ExactTestsOrder
+ExactHeightGCD	src/ExactHeightGCD.lean	265	yes	ExactHeightCoeff
+ExactTests	src/ExactTests.lean	76	yes	ExactTestsReindex, Fixed
+ExactTestsBox	src/ExactTestsBox.lean	56	yes	ExactHeightData, ExactTests
+ExactTestsData	src/ExactTestsData.lean	47	yes	MarksBounds
+ExactTestsOrder	src/ExactTestsOrder.lean	58	yes	ExactTestsData
+ExactTestsProposed	src/ExactTestsProposed.lean	40	yes	ExactTestsBox
+ExactTestsReindex	src/ExactTestsReindex.lean	96	yes	ExactTestsData
+ExactTestsRun	src/ExactTestsRun.lean	104	yes	ExactHeight, ExactTestsProposed
+FRAggregate	src/FRAggregate.lean	130	yes	FRBad, FRMomTests, FROdd
+FRAvg	src/FRAvg.lean	161	yes	FRBase
+FRBad	src/FRBad.lean	27	yes	FRBadCount, FRMix
+FRBadAlg	src/FRBadAlg.lean	173	yes	FRBase
+FRBadCount	src/FRBadCount.lean	119	yes	FRBadFour
+FRBadFour	src/FRBadFour.lean	143	yes	FRAvg, FRBadStar
+FRBadLift	src/FRBadLift.lean	28	no	FRBad, LocalEightTransfer
+FRBadStar	src/FRBadStar.lean	47	yes	FRBadAlg
+FRBase	src/FRBase.lean	76	yes	MainTheorem
+FRDraw	src/FRDraw.lean	89	yes	FRDrawLaw, FRDrawPole
+FRDrawChart	src/FRDrawChart.lean	128	yes	FRDrawHesse
+FRDrawDefs	src/FRDrawDefs.lean	36	yes	FRBase
+FRDrawHalf	src/FRDrawHalf.lean	104	yes	FRDrawRetention
+FRDrawHesse	src/FRDrawHesse.lean	129	yes	FRDrawDefs
+FRDrawJoint	src/FRDrawJoint.lean	85	yes	FRDraw, FROddDefs
+FRDrawLaw	src/FRDrawLaw.lean	83	yes	FRDrawHalf, FRDrawPartner
+FRDrawPartner	src/FRDrawPartner.lean	99	yes	FRDrawChart
+FRDrawPole	src/FRDrawPole.lean	28	yes	FRDrawDefs
+FRDrawRetention	src/FRDrawRetention.lean	130	yes	FRAvg, FRDrawChart
+FRDrawSharp	src/FRDrawSharp.lean	129	no	FRDraw
+FRLast	src/FRLast.lean	87	yes	FRLastLines
+FRLastBase	src/FRLastBase.lean	90	yes	FRBase
+FRLastExact	src/FRLastExact.lean	44	no	FRBadLift, FRLastTight
+FRLastLines	src/FRLastLines.lean	145	yes	FRAvg, FRLastBase
+FRLastTight	src/FRLastTight.lean	125	no	FRLast
+FRLine	src/FRLine.lean	101	yes	FRLineGraph
+FRLineGraph	src/FRLineGraph.lean	171	yes	FRLineRotate
+FRLineRotate	src/FRLineRotate.lean	124	yes	FRAvg
+FRMix	src/FRMix.lean	97	yes	FRMixAffine
+FRMixAffine	src/FRMixAffine.lean	92	yes	FRAvg
+FRMom	src/FRMom.lean	73	yes	FRMomSample
+FRMomEnergy	src/FRMomEnergy.lean	164	yes	FRMomEnergyCover
+FRMomEnergyCore	src/FRMomEnergyCore.lean	144	yes	FRMomEnergyExact
+FRMomEnergyCover	src/FRMomEnergyCover.lean	140	yes	FRMomEnergyHigh
+FRMomEnergyExact	src/FRMomEnergyExact.lean	189	yes	FRMomEnergyHorizontal
+FRMomEnergyHigh	src/FRMomEnergyHigh.lean	104	yes	FRMomEnergyRare
+FRMomEnergyHorizontal	src/FRMomEnergyHorizontal.lean	68	yes	FRMomEnergyPair
+FRMomEnergyLaw	src/FRMomEnergyLaw.lean	151	yes	FRMom
+FRMomEnergyMove	src/FRMomEnergyMove.lean	151	yes	FRMomEnergyPair, FRMomEnergyTransport
+FRMomEnergyPair	src/FRMomEnergyPair.lean	156	yes	FRMomEnergyTable, FRPoleAffine
+FRMomEnergyRare	src/FRMomEnergyRare.lean	136	yes	FRMomEnergyLaw
+FRMomEnergyRow	src/FRMomEnergyRow.lean	133	yes	FRMomEnergyVec
+FRMomEnergyTable	src/FRMomEnergyTable.lean	166	yes	FRMomEnergy, FRMomEnergyRow, FolnerTableLoss
+FRMomEnergyThird	src/FRMomEnergyThird.lean	95	yes	FRMomEnergyCore
+FRMomEnergyThree	src/FRMomEnergyThree.lean	140	yes	FRMomEnergyExact, FRMomEnergyMove
+FRMomEnergyTransport	src/FRMomEnergyTransport.lean	157	yes	ChartOps, FRMomEnergyTable
+FRMomEnergyTree	src/FRMomEnergyTree.lean	99	yes	FRMomEnergyThree, VecTreeSides
+FRMomEnergyVec	src/FRMomEnergyVec.lean	111	yes	FRMomEnergyLaw, TableExpanded
+FRMomHit	src/FRMomHit.lean	109	yes	FRBase
+FRMomSample	src/FRMomSample.lean	136	yes	FRAvg, FRMomHit
+FRMomTests	src/FRMomTests.lean	64	yes	FRMom, FROddDefs
+FROdd	src/FROdd.lean	74	yes	FRLast, FRLine, FROddUnion
+FROddCRT	src/FROddCRT.lean	54	yes	LocalHesseLift
+FROddCover	src/FROddCover.lean	90	yes	FRLastBase, FRLineRotate, FROddDirect
+FROddDefs	src/FROddDefs.lean	64	yes	FRBase
+FROddDirect	src/FROddDirect.lean	138	yes	FRAvg, FROddDefs
+FROddJoint	src/FROddJoint.lean	113	yes	FROddCRT, FROddLift, LocalEightAggregate
+FROddLift	src/FROddLift.lean	98	yes	FROddTransfer, LocalEightArrayLines, LocalHesseArray
+FROddTight	src/FROddTight.lean	46	no	FRLastTight, FROdd
+FROddTransfer	src/FROddTransfer.lean	64	yes	FRAvg, FROddDefs
+FROddUnion	src/FROddUnion.lean	79	yes	FROddCover
+FRPoleAffine	src/FRPoleAffine.lean	75	yes	FRPoleTransport, Table
+FRPoleAll	src/FRPoleAll.lean	69	yes	FRPoleEnd
+FRPoleBridge	src/FRPoleBridge.lean	118	yes	FRPoleDepthTests, FolnerBridge
+FRPoleBudget	src/FRPoleBudget.lean	163	yes	CRTArithmetic, ChartNetBudget, FRPoleStage
+FRPoleCandidate	src/FRPoleCandidate.lean	119	yes	FRPoleAll, FRPoleOffset
+FRPoleCount	src/FRPoleCount.lean	183	yes	FRBase
+FRPoleDepth	src/FRPoleDepth.lean	157	yes	CRTSmall, FRPoleForce
+FRPoleDepthTests	src/FRPoleDepthTests.lean	90	yes	FRPoleDepth, LocalHessePeriods
+FRPoleEnd	src/FRPoleEnd.lean	100	yes	FROddUnion, FRPoleTable
+FRPoleEvent	src/FRPoleEvent.lean	132	yes	FRPolePair, LocalEightArrayLines
+FRPoleForce	src/FRPoleForce.lean	130	yes	FRPoleReturn
+FRPoleGap	src/FRPoleGap.lean	104	yes	FRPoleResidues
+FRPoleMovement	src/FRPoleMovement.lean	119	yes	FRPoleStage
+FRPoleOffset	src/FRPoleOffset.lean	105	yes	FRPoleSetup
+FRPolePair	src/FRPolePair.lean	185	yes	ChartColor, ChartPlanes, FRPoleCandidate
+FRPoleResidues	src/FRPoleResidues.lean	90	yes	FRPoleCount, FRPoleShift
+FRPoleReturn	src/FRPoleReturn.lean	106	yes	FRPoleEvent, FRPoleVector, VecBasic
+FRPoleSetup	src/FRPoleSetup.lean	124	yes	FRPoleEnd, LocalHesseLift
+FRPoleShift	src/FRPoleShift.lean	145	yes	FRAvg
+FRPoleSparse	src/FRPoleSparse.lean	103	yes	FRMomSample, FRPoleGap
+FRPoleStage	src/FRPoleStage.lean	138	yes	FRPoleBridge, Stage
+FRPoleTable	src/FRPoleTable.lean	90	yes	FRPoleAffine, TableExpanded
+FRPoleTransport	src/FRPoleTransport.lean	119	yes	CRTQuotient, FRPoleSparse
+FRPoleVector	src/FRPoleVector.lean	151	yes	FRAvg, FRMomEnergyVec
+FRPoleWindow	src/FRPoleWindow.lean	175	yes	FRPoleBudget, SignedCutWindow
+Families	prior/Families.lean	112	yes	ModuliFacts, PullbackDegree
+Family	src/Family.lean	122	yes	Marks, PrescribedRoot, Prime, Radius
+FirstWindow	src/FirstWindow.lean	146	yes	FRPoleMovement, Plateau
+Fixed	src/Fixed.lean	127	yes	Family, MarksClear, RankGeometry
+FixedActual	src/FixedActual.lean	87	yes	FixedAll
+FixedAll	src/FixedAll.lean	105	yes	FixedCover
+FixedBase	src/FixedBase.lean	71	yes	FixedActual
+FixedCover	src/FixedCover.lean	89	yes	FixedMerge
+FixedMerge	src/FixedMerge.lean	95	yes	FixedPencil
+FixedPencil	src/FixedPencil.lean	91	yes	WrongColor
+FlatCopies	src/FlatCopies.lean	117	yes	CrossedChild
+FlatFrame	src/FlatFrame.lean	106	yes	FlatWrong
+FlatLast	src/FlatLast.lean	109	yes	FlatRegularEx
+FlatQuadratic	src/FlatQuadratic.lean	90	yes	FlatWindow
+FlatRegular	src/FlatRegular.lean	116	yes	FlatQuadratic
+FlatRegularEx	src/FlatRegularEx.lean	99	yes	FlatRegular
+FlatWindow	src/FlatWindow.lean	103	yes	FlatFrame
+FlatWrong	src/FlatWrong.lean	127	yes	FlatCopies
+FluctuationBase	src/FluctuationBase.lean	188	yes	FRMomEnergyLaw
+FluctuationDepth	src/FluctuationDepth.lean	201	yes	CRTSmall, FluctuationRows, Growth
+FluctuationDigit	src/FluctuationDigit.lean	161	yes	FluctuationShift
+FluctuationH	src/FluctuationH.lean	102	yes	FluctuationDepth, FluctuationHigh, FluctuationReady
+FluctuationHigh	src/FluctuationHigh.lean	90	yes	FluctuationProfile, FluctuationQuartet
+FluctuationHorizontal	src/FluctuationHorizontal.lean	153	yes	FluctuationScarce
+FluctuationMatrixDepth	src/FluctuationMatrixDepth.lean	106	yes	FluctuationDepth, ObserveRules
+FluctuationMissing	src/FluctuationMissing.lean	170	yes	FluctuationWeighted
+FluctuationMove	src/FluctuationMove.lean	149	yes	FluctuationHorizontal
+FluctuationOffset	src/FluctuationOffset.lean	134	yes	FluctuationShift
+FluctuationP	src/FluctuationP.lean	125	yes	FluctuationReady
+FluctuationProfile	src/FluctuationProfile.lean	147	yes	FluctuationMissing, FluctuationOffset
+FluctuationQuartet	src/FluctuationQuartet.lean	139	yes	FluctuationVariance, LocalEightRules
+FluctuationRamp	src/FluctuationRamp.lean	128	yes	FluctuationP
+FluctuationReady	src/FluctuationReady.lean	128	yes	FluctuationProfile, FluctuationRows
+FluctuationRows	src/FluctuationRows.lean	57	yes	FluctuationDigit
+FluctuationScarce	src/FluctuationScarce.lean	189	yes	FluctuationRamp
+FluctuationShift	src/FluctuationShift.lean	140	yes	FluctuationQuartet, FluctuationWeighted
+FluctuationTransfer	src/FluctuationTransfer.lean	129	yes	ChartDefs, FluctuationMove
+FluctuationVariance	src/FluctuationVariance.lean	123	yes	FluctuationBase
+FluctuationWeighted	src/FluctuationWeighted.lean	170	yes	FluctuationVariance
+Folner	src/Folner.lean	171	yes	FolnerLevels, FolnerSplit
+FolnerBridge	src/FolnerBridge.lean	144	yes	FolnerBridgeMoves, NetBound
+FolnerBridgeBranch	src/FolnerBridgeBranch.lean	100	yes	FolnerBridgeStages, NetConclusion
+FolnerBridgeCert	src/FolnerBridgeCert.lean	120	yes	ChartTable, FolnerSelect
+FolnerBridgeJoint	src/FolnerBridgeJoint.lean	79	yes	FolnerBridgeNets
+FolnerBridgeMoves	src/FolnerBridgeMoves.lean	110	yes	FolnerBridgeCert, FolnerTableRows
+FolnerBridgeNets	src/FolnerBridgeNets.lean	98	yes	ChartNetJoint, FolnerBridge
+FolnerBridgeStages	src/FolnerBridgeStages.lean	111	yes	FolnerBridgeJoint
+FolnerLaw	src/FolnerLaw.lean	148	yes	
+FolnerLevels	src/FolnerLevels.lean	179	yes	FolnerLaw
+FolnerSelect	src/FolnerSelect.lean	53	yes	FolnerStages, NetAccounting
+FolnerSplit	src/FolnerSplit.lean	148	yes	FolnerLaw, MotionOps
+FolnerStages	src/FolnerStages.lean	98	yes	FRAvg
+FolnerTable	src/FolnerTable.lean	66	yes	Folner, MarksBudgetFixed, TableExpanded
+FolnerTableLoss	src/FolnerTableLoss.lean	172	yes	FolnerTable
+FolnerTableRows	src/FolnerTableRows.lean	102	yes	FolnerTableShuffle, LocalHesseArray
+FolnerTableShuffle	src/FolnerTableShuffle.lean	125	yes	FolnerTableLoss
+FourMany	src/FourMany.lean	83	yes	FourOne
+FourOne	src/FourOne.lean	73	yes	FourPrice
+FourPack	src/FourPack.lean	57	yes	FourSystem
+FourPrice	src/FourPrice.lean	80	yes	ReturnWidth
+FourShared	src/FourShared.lean	59	yes	FourMany, FourPack
+FourSystem	src/FourSystem.lean	73	yes	FourOne
+FullProof	prior/FullProof.lean	84840	yes	
+GeometryComplete	src/GeometryComplete.lean	83	yes	ObliqueLabels
+GridActive	src/GridActive.lean	80	yes	GridRequest
+GridBox	src/GridBox.lean	93	yes	GridClear
+GridClear	src/GridClear.lean	71	yes	ArchCandidates
+GridCost	src/GridCost.lean	91	yes	GridPitch
+GridDominate	src/GridDominate.lean	93	yes	GridCost
+GridMap	src/GridMap.lean	85	yes	GridBox
+GridMass	src/GridMass.lean	88	yes	GridDominate
+GridMean	src/GridMean.lean	79	yes	GridMap
+GridPitch	src/GridPitch.lean	92	yes	GridScales
+GridPole	src/GridPole.lean	96	yes	GridMass
+GridQuartet	src/GridQuartet.lean	80	yes	GridPole
+GridRequest	src/GridRequest.lean	106	yes	GridQuartet
+GridScales	src/GridScales.lean	86	yes	GridMean
+GroupAffinePart	src/GroupAffinePart.lean	52	yes	GroupPartData
+GroupAligned	src/GroupAligned.lean	66	yes	GroupBaseMove
+GroupAssemble	src/GroupAssemble.lean	76	yes	GroupThree
+GroupAxis	src/GroupAxis.lean	59	yes	GroupBase
+GroupBase	src/GroupBase.lean	64	yes	GroupTranslations
+GroupBaseMove	src/GroupBaseMove.lean	66	yes	GroupShared
+GroupBoth	src/GroupBoth.lean	89	yes	GroupStart
+GroupCharge	src/GroupCharge.lean	66	yes	GroupMatch
+GroupCombine	src/GroupCombine.lean	68	yes	GroupJoin
+GroupConflict	src/GroupConflict.lean	57	yes	GroupSelect
+GroupDelay	src/GroupDelay.lean	69	yes	GroupBoth
+GroupDrift	src/GroupDrift.lean	75	yes	GroupFactor
+GroupExtract	src/GroupExtract.lean	52	yes	GroupCombine
+GroupFactor	src/GroupFactor.lean	83	yes	GroupOffset
+GroupFinal	src/GroupFinal.lean	73	yes	GroupOffer
+GroupFrame	src/GroupFrame.lean	64	yes	GroupTorus
+GroupFuse	src/GroupFuse.lean	76	yes	GroupSquarePart
+GroupHorizontal	src/GroupHorizontal.lean	86	yes	GroupMany
+GroupJoin	src/GroupJoin.lean	50	yes	GroupLayer
+GroupLayer	src/GroupLayer.lean	61	yes	GroupFinal
+GroupLocked	src/GroupLocked.lean	81	yes	GroupAssemble
+GroupMain	src/GroupMain.lean	52	yes	GroupRefresh
+GroupMany	src/GroupMany.lean	96	yes	GroupDelay
+GroupMatch	src/GroupMatch.lean	96	yes	GroupMain
+GroupNormal	src/GroupNormal.lean	62	yes	GroupFrame
+GroupOffer	src/GroupOffer.lean	74	yes	GroupCharge
+GroupOffset	src/GroupOffset.lean	70	yes	GroupNormal
+GroupPartData	src/GroupPartData.lean	66	yes	GroupAligned
+GroupPolynomial	src/GroupPolynomial.lean	46	yes	GroupRepresent
+GroupPrices	src/GroupPrices.lean	71	yes	GroupDrift
+GroupQuadratic	src/GroupQuadratic.lean	72	yes	GroupPrices
+GroupRefresh	src/GroupRefresh.lean	59	yes	GroupConflict
+GroupRepresent	src/GroupRepresent.lean	37	yes	GroupExtract
+GroupRestrict	src/GroupRestrict.lean	64	yes	ObserveFinal
+GroupScalarNear	src/GroupScalarNear.lean	36	yes	GroupAxis
+GroupSelect	src/GroupSelect.lean	71	yes	GroupRestrict
+GroupShared	src/GroupShared.lean	100	yes	GroupLocked
+GroupSquarePart	src/GroupSquarePart.lean	80	yes	GroupAffinePart
+GroupStart	src/GroupStart.lean	55	yes	GroupFuse
+GroupThree	src/GroupThree.lean	69	yes	GroupTrack
+GroupTorus	src/GroupTorus.lean	68	yes	GroupScalarNear
+GroupTrack	src/GroupTrack.lean	55	yes	GroupQuadratic
+GroupTranslations	src/GroupTranslations.lean	52	yes	GroupPolynomial
+Growth	src/Growth.lean	176	yes	
+Infinity	prior/Infinity.lean	99	yes	CanonicalLine
+InitialOffer	src/InitialOffer.lean	103	yes	RegularOrder, SupportedOnly
+InitialTags	src/InitialTags.lean	140	yes	InitialOffer
+Intervals	src/Intervals.lean	120	yes	Depth
+InvariantScale	src/InvariantScale.lean	100	yes	InvariantScaleJoint, RegularBound
+InvariantScaleAverage	src/InvariantScaleAverage.lean	133	yes	RegularRates, ResidualRates
+InvariantScaleJoint	src/InvariantScaleJoint.lean	63	yes	InvariantScaleScalar
+InvariantScaleRate	src/InvariantScaleRate.lean	82	yes	InvariantScaleAverage, ResidualRegular
+InvariantScaleScalar	src/InvariantScaleScalar.lean	96	yes	InvariantScaleRate
+JointAverage	src/JointAverage.lean	110	yes	JointWindow
+JointBudget	src/JointBudget.lean	116	yes	JointAverage
+JointCombine	src/JointCombine.lean	80	yes	JointBudget
+JointShifts	src/JointShifts.lean	109	yes	JointCombine
+JointWindow	src/JointWindow.lean	139	yes	SignedCutSkip, TwoCenter
+LinearAnchor	src/LinearAnchor.lean	65	yes	LinearScalar
+LinearAnchorTest	src/LinearAnchorTest.lean	88	yes	LinearAnchor
+LinearAxisFinish	src/LinearAxisFinish.lean	105	yes	LinearAxisSamples
+LinearAxisOffer	src/LinearAxisOffer.lean	87	yes	LinearAxisPrice
+LinearAxisPrice	src/LinearAxisPrice.lean	75	yes	LinearIntegrate
+LinearAxisSamples	src/LinearAxisSamples.lean	56	yes	LinearAxisOffer
+LinearBound	src/LinearBound.lean	117	yes	LinearOffer
+LinearCases	src/LinearCases.lean	90	yes	LinearCombine
+LinearCenter	src/LinearCenter.lean	85	yes	LinearPole
+LinearCheckPrice	src/LinearCheckPrice.lean	71	yes	LinearPair
+LinearChild	src/LinearChild.lean	112	yes	GeometryComplete
+LinearCombine	src/LinearCombine.lean	79	yes	LinearPrice
+LinearCommon	src/LinearCommon.lean	54	yes	LinearWindow
+LinearDirection	src/LinearDirection.lean	65	yes	LinearCommon
+LinearFull	src/LinearFull.lean	59	yes	LinearWeak
+LinearHorizontal	src/LinearHorizontal.lean	96	yes	LinearLast
+LinearIntegrate	src/LinearIntegrate.lean	108	yes	LinearRare
+LinearLast	src/LinearLast.lean	62	yes	LinearTriangle
+LinearOffer	src/LinearOffer.lean	106	yes	LinearCases
+LinearPair	src/LinearPair.lean	72	yes	LinearCenter
+LinearPlaces	src/LinearPlaces.lean	48	yes	LinearAxisFinish
+LinearPole	src/LinearPole.lean	45	yes	LinearHorizontal
+LinearPrice	src/LinearPrice.lean	57	yes	LinearDirection
+LinearRare	src/LinearRare.lean	71	yes	LinearAnchorTest
+LinearReturn	src/LinearReturn.lean	92	yes	LinearBound
+LinearRoute	src/LinearRoute.lean	49	yes	LinearTrials
+LinearScalar	src/LinearScalar.lean	63	yes	LinearRoute
+LinearTrials	src/LinearTrials.lean	57	yes	LinearCheckPrice
+LinearTriangle	src/LinearTriangle.lean	96	yes	LinearReturn
+LinearWeak	src/LinearWeak.lean	99	yes	LinearChild
+LinearWindow	src/LinearWindow.lean	75	yes	LinearFull
+LocalCounts	src/LocalCounts.lean	167	yes	LocalMarginal
+LocalCountsLists	src/LocalCountsLists.lean	180	yes	LocalCounts
+LocalEight	src/LocalEight.lean	130	yes	LocalEightRules
+LocalEightAggregate	src/LocalEightAggregate.lean	34	yes	FRAggregate, LocalEightSamples
+LocalEightArray	src/LocalEightArray.lean	156	yes	LocalCountsLists, LocalEightTransfer
+LocalEightArrayLines	src/LocalEightArrayLines.lean	45	yes	LocalEightArray
+LocalEightJoint	src/LocalEightJoint.lean	190	yes	FRAvg, LocalEightArray
+LocalEightLift	src/LocalEightLift.lean	147	yes	FRBase, LocalEightOps
+LocalEightOps	src/LocalEightOps.lean	92	yes	LocalEight, MarksOps
+LocalEightRules	src/LocalEightRules.lean	147	yes	LocalMarginal
+LocalEightSamples	src/LocalEightSamples.lean	107	yes	FRMomTests, LocalEightJoint
+LocalEightTransfer	src/LocalEightTransfer.lean	175	yes	LocalEightLift
+LocalGeometry	src/LocalGeometry.lean	146	yes	RayComplete
+LocalHesse	src/LocalHesse.lean	43	yes	LocalMarginal
+LocalHesseArray	src/LocalHesseArray.lean	71	yes	LocalEightArray, LocalHesseLift, LocalHesseOps
+LocalHesseCRT	src/LocalHesseCRT.lean	57	yes	CRT, LocalHesseDepth
+LocalHesseCandidates	src/LocalHesseCandidates.lean	68	yes	FRPoleCandidate, LocalHessePeriods
+LocalHesseChart	src/LocalHesseChart.lean	109	yes	LocalHesse
+LocalHesseConcrete	src/LocalHesseConcrete.lean	108	yes	Family, LocalHesseChart, LocalHesseRadius, MarksBounds
+LocalHesseDepth	src/LocalHesseDepth.lean	146	yes	LocalHesseJoint
+LocalHesseDraw	src/LocalHesseDraw.lean	92	yes	FRDrawDefs, LocalHesseChart
+LocalHesseJoint	src/LocalHesseJoint.lean	144	yes	FRDrawJoint, FROddCRT, LocalHessePole, PoleAggregate
+LocalHesseLift	src/LocalHesseLift.lean	152	yes	LocalEightLift, LocalHesseDraw
+LocalHesseOps	src/LocalHesseOps.lean	78	yes	LocalHesseDraw, MarksOps
+LocalHessePass	src/LocalHessePass.lean	118	yes	FRPoleResidues, LocalHesseDepth
+LocalHessePeriods	src/LocalHessePeriods.lean	150	yes	FRPoleOffset, LocalHesseTable
+LocalHessePole	src/LocalHessePole.lean	133	yes	ChartDefs, FRDrawChart, FRDrawPole, LocalHesseLift
+LocalHesseRadius	src/LocalHesseRadius.lean	18	yes	Radius
+LocalHesseTable	src/LocalHesseTable.lean	102	yes	FRPoleAll, LocalHessePass
+LocalMarginal	src/LocalMarginal.lean	121	yes	LocalMass
+LocalMass	src/LocalMass.lean	31	yes	MainTheorem
+LocalizationProblem	src/LocalizationProblem.lean	89	yes	InitialTags, SupportSeed
+LoneDilate	src/LoneDilate.lean	64	yes	LoneDilateWindow
+LoneDilateAverage	src/LoneDilateAverage.lean	101	yes	LoneDilateSet, VecBasicMix
+LoneDilateSet	src/LoneDilateSet.lean	95	yes	Folner, TwoCenterDefs
+LoneDilateWindow	src/LoneDilateWindow.lean	145	yes	LoneDilateAverage, StarsLone
+MainTheorem	prior/MainTheorem.lean	114	yes	Separation
+Marks	src/Marks.lean	171	yes	MainTheorem
+MarksBounds	src/MarksBounds.lean	128	yes	Marks
+MarksBudget	src/MarksBudget.lean	116	yes	MarksBudgetPoly, MarksBudgetScale
+MarksBudgetDepth	src/MarksBudgetDepth.lean	83	yes	Radius
+MarksBudgetFixed	src/MarksBudgetFixed.lean	61	yes	Family, MarksBudget, MarksBudgetDepth
+MarksBudgetPoly	src/MarksBudgetPoly.lean	235	yes	MarksBounds, MarksBudgetSpan
+MarksBudgetScale	src/MarksBudgetScale.lean	95	yes	Growth, MarksBudgetSpan
+MarksBudgetSpan	src/MarksBudgetSpan.lean	181	yes	MarksOps
+MarksClear	src/MarksClear.lean	188	yes	MarksBounds
+MarksOps	src/MarksOps.lean	131	yes	Marks
+Menus	src/Menus.lean	165	yes	Growth
+MeshColors	src/MeshColors.lean	81	yes	MeshNamed
+MeshCross	src/MeshCross.lean	87	yes	MeshDisagreement
+MeshDepth	src/MeshDepth.lean	96	yes	MeshSize
+MeshDisagreement	src/MeshDisagreement.lean	80	yes	MeshRecord
+MeshEnds	src/MeshEnds.lean	81	yes	GridActive
+MeshNamed	src/MeshNamed.lean	86	yes	MeshDepth
+MeshNear	src/MeshNear.lean	79	yes	MeshColors
+MeshPath	src/MeshPath.lean	92	yes	MeshNear
+MeshRecord	src/MeshRecord.lean	106	yes	MeshStep
+MeshSize	src/MeshSize.lean	89	yes	MeshEnds
+MeshStep	src/MeshStep.lean	85	yes	MeshPath
+ModuliFacts	prior/ModuliFacts.lean	119	yes	CurveClasses, Infinity
+MotionOps	src/MotionOps.lean	177	yes	Growth, MotionOpsBase
+MotionOpsBase	src/MotionOpsBase.lean	171	yes	MarksOps
+MoveVertex	src/MoveVertex.lean	203	yes	ChartOps, LocalEightArrayLines, StarsOps, TableExpanded
+MoveVertexBudget	src/MoveVertexBudget.lean	178	yes	Family, MarksBudgetDepth, MoveVertexSecond, StarsScalarCost
+MoveVertexCover	src/MoveVertexCover.lean	214	yes	MoveVertexMass
+MoveVertexMass	src/MoveVertexMass.lean	198	yes	MoveVertex
+MoveVertexRay	src/MoveVertexRay.lean	199	yes	MoveVertexSecond
+MoveVertexRayInput	src/MoveVertexRayInput.lean	128	yes	DoubleCover, MoveVertexRay
+MoveVertexSecond	src/MoveVertexSecond.lean	167	yes	MoveVertexCover
+NetAccounting	src/NetAccounting.lean	134	yes	FRAvg, FROddDefs
+NetBound	src/NetBound.lean	102	yes	FolnerStages, NetAccounting, PoleAggregate
+NetConclusion	src/NetConclusion.lean	70	yes	CommonDraw, NetBound
+ObliqueAmount	src/ObliqueAmount.lean	87	yes	ObliquePole
+ObliqueAnchor	src/ObliqueAnchor.lean	92	yes	ObliqueRows
+ObliqueBlend	src/ObliqueBlend.lean	64	yes	ObliqueConjugate
+ObliqueConjugate	src/ObliqueConjugate.lean	108	yes	ObliqueInvariant
+ObliqueCount	src/ObliqueCount.lean	76	yes	ObliqueReturn
+ObliqueFixed	src/ObliqueFixed.lean	86	yes	ObliqueBlend
+ObliqueFreq	src/ObliqueFreq.lean	137	yes	ObliqueFreqRay
+ObliqueFreqFour	src/ObliqueFreqFour.lean	217	yes	ObliqueFreqPair, ObliqueQuartetPair
+ObliqueFreqMix	src/ObliqueFreqMix.lean	130	yes	FlatLast
+ObliqueFreqPair	src/ObliqueFreqPair.lean	153	yes	ObliqueFreq
+ObliqueFreqRay	src/ObliqueFreqRay.lean	131	yes	ObliqueFreqMix
+ObliqueIntegrate	src/ObliqueIntegrate.lean	93	yes	ObliqueRare
+ObliqueInvariant	src/ObliqueInvariant.lean	70	yes	ObliqueRay
+ObliqueLabels	src/ObliqueLabels.lean	115	yes	ObliqueSamples
+ObliqueMixed	src/ObliqueMixed.lean	155	yes	JointCombine
+ObliqueMixedBase	src/ObliqueMixedBase.lean	95	yes	ChildBaseAverage, ObliqueMixed
+ObliqueMixedBounded	src/ObliqueMixedBounded.lean	74	yes	ObliqueMixedCost
+ObliqueMixedCost	src/ObliqueMixedCost.lean	89	yes	ObliqueMixedBase, TransverseCost
+ObliqueOffer	src/ObliqueOffer.lean	94	yes	ObliquePrice
+ObliqueOverlap	src/ObliqueOverlap.lean	101	yes	ObliqueStar
+ObliquePole	src/ObliquePole.lean	84	yes	ObliqueSix
+ObliquePrice	src/ObliquePrice.lean	114	yes	ObliqueCount
+ObliqueQuartet	src/ObliqueQuartet.lean	120	yes	FlatLast
+ObliqueQuartetChart	src/ObliqueQuartetChart.lean	64	yes	ObliqueQuartetPair
+ObliqueQuartetPair	src/ObliqueQuartetPair.lean	90	yes	ObliqueQuartet
+ObliqueRare	src/ObliqueRare.lean	74	yes	ObliqueAmount
+ObliqueRay	src/ObliqueRay.lean	108	yes	ObliqueTest
+ObliqueReturn	src/ObliqueReturn.lean	98	yes	ObliqueIntegrate
+ObliqueRows	src/ObliqueRows.lean	93	yes	FlatLast
+ObliqueSamples	src/ObliqueSamples.lean	60	yes	ObliqueOffer
+ObliqueSix	src/ObliqueSix.lean	114	yes	ObliqueFixed
+ObliqueStage	src/ObliqueStage.lean	87	yes	ObliqueFreqFour, ObliqueMixedBounded, ObliqueOverlap, ObliqueQuartetChart
+ObliqueStar	src/ObliqueStar.lean	62	yes	ObliqueAnchor
+ObliqueTest	src/ObliqueTest.lean	113	yes	ObliqueStage
+Observation	src/Observation.lean	139	yes	Scales
+ObserveAction	src/ObserveAction.lean	56	yes	ObserveOrbit
+ObserveAllowed	src/ObserveAllowed.lean	59	yes	ObserveSchedule
+ObserveAny	src/ObserveAny.lean	65	yes	ObserveRepaint
+ObserveAvoid	src/ObserveAvoid.lean	51	yes	ObserveCoverage
+ObserveBaseRow	src/ObserveBaseRow.lean	60	yes	ObserveMatrixRows
+ObserveBasis	src/ObserveBasis.lean	59	yes	ObserveFix
+ObserveBox	src/ObserveBox.lean	63	yes	ObserveCommon
+ObserveBridge	src/ObserveBridge.lean	68	yes	ObserveInside
+ObserveBudget	src/ObserveBudget.lean	67	yes	ObserveInside
+ObserveBundle	src/ObserveBundle.lean	65	yes	ObserveDesignDepth
+ObserveChartBound	src/ObserveChartBound.lean	49	yes	ObserveCharts
+ObserveCharts	src/ObserveCharts.lean	46	yes	ObserveBasis
+ObserveChildGrid	src/ObserveChildGrid.lean	62	yes	ObserveParentGrid
+ObserveChildResult	src/ObserveChildResult.lean	61	yes	ObserveChildGrid
+ObserveChildren	src/ObserveChildren.lean	69	yes	ObserveVertexMap
+ObserveChoose	src/ObserveChoose.lean	55	yes	ObserveProfile
+ObserveClean	src/ObserveClean.lean	54	yes	ObserveSixBound
+ObserveClear	src/ObserveClear.lean	58	yes	ObserveRepeated
+ObserveColumn	src/ObserveColumn.lean	67	yes	ObserveClear
+ObserveCommon	src/ObserveCommon.lean	37	yes	ObserveGap
+ObserveCompare	src/ObserveCompare.lean	52	yes	FluctuationScarce, FluctuationTransfer, ObserveNormal
+ObserveConjugate	src/ObserveConjugate.lean	46	yes	ObserveEnergy
+ObserveCoords	src/ObserveCoords.lean	57	yes	ObserveCost
+ObserveCore	src/ObserveCore.lean	53	yes	ObservePack
+ObserveCorrelation	src/ObserveCorrelation.lean	30	yes	ObserveDirection
+ObserveCost	src/ObserveCost.lean	34	yes	ObserveUnits
+ObserveCounts	src/ObserveCounts.lean	61	yes	ObserveParentResult
+ObserveCoverage	src/ObserveCoverage.lean	51	yes	ObserveMatrix
+ObserveCross	src/ObserveCross.lean	36	yes	ObserveEmpirical
+ObserveCut	src/ObserveCut.lean	71	yes	ObservePlan
+ObserveData	src/ObserveData.lean	61	yes	ObserveMotionDepth
+ObserveDepth	src/ObserveDepth.lean	53	yes	ObservePayment
+ObserveDesign	src/ObserveDesign.lean	71	yes	ObserveMatrixPoint
+ObserveDesignDepth	src/ObserveDesignDepth.lean	59	yes	ObserveDesign
+ObserveDeviation	src/ObserveDeviation.lean	37	yes	ObserveCross
+ObserveDirection	src/ObserveDirection.lean	56	yes	ObserveConjugate
+ObserveDisplacements	src/ObserveDisplacements.lean	60	yes	ObserveNumbers
+ObserveEmpirical	src/ObserveEmpirical.lean	45	yes	ObserveSum
+ObserveEndpoints	src/ObserveEndpoints.lean	66	yes	ObserveHTransfer
+ObserveEnergy	src/ObserveEnergy.lean	53	yes	ObserveResidual
+ObserveExperiment	src/ObserveExperiment.lean	33	yes	ObserveResolve
+ObserveFactors	src/ObserveFactors.lean	59	yes	ObserveThree
+ObserveFamily	src/ObserveFamily.lean	43	yes	ObserveDeviation
+ObserveFinal	src/ObserveFinal.lean	55	yes	ObserveLoss
+ObserveFinish	src/ObserveFinish.lean	60	yes	ObserveMain
+ObserveFinite	src/ObserveFinite.lean	55	yes	ObserveReady
+ObserveFix	src/ObserveFix.lean	38	yes	ObserveScalar
+ObserveGap	src/ObserveGap.lean	40	yes	ObserveProjection
+ObserveGoal	src/ObserveGoal.lean	76	yes	ObserveMaximum
+ObserveGrid	src/ObserveGrid.lean	70	yes	ObserveRowClose
+ObserveHGeneral	src/ObserveHGeneral.lean	53	yes	ObserveDisplacements
+ObserveHHit	src/ObserveHHit.lean	48	yes	ObserveHSetup
+ObserveHMean	src/ObserveHMean.lean	63	yes	ObserveHSingle
+ObserveHResult	src/ObserveHResult.lean	53	yes	ObserveHMean
+ObserveHSetup	src/ObserveHSetup.lean	57	yes	ObserveHGeneral
+ObserveHSingle	src/ObserveHSingle.lean	46	yes	ObserveHHit
+ObserveHTransfer	src/ObserveHTransfer.lean	55	yes	ObservePaint
+ObserveHorizontal	src/ObserveHorizontal.lean	51	yes	ObserveClean
+ObserveInequalities	src/ObserveInequalities.lean	64	yes	ObserveCounts
+ObserveInput	src/ObserveInput.lean	53	yes	ObserveData
+ObserveInside	src/ObserveInside.lean	55	yes	ObserveTransform
+ObserveInterpolation	src/ObserveInterpolation.lean	47	yes	ObserveExperiment
+ObserveJoint	src/ObserveJoint.lean	45	yes	ObserveSeries
+ObserveLaw	src/ObserveLaw.lean	61	yes	ObserveCorrelation
+ObserveLazy	src/ObserveLazy.lean	42	yes	ObservePenalty
+ObserveLineHit	src/ObserveLineHit.lean	66	yes	ObserveLinePair, ObserveMeanRows
+ObserveLineList	src/ObserveLineList.lean	55	yes	ObserveLineScale
+ObserveLinePair	src/ObserveLinePair.lean	55	yes	ObserveLineList
+ObserveLineParam	src/ObserveLineParam.lean	62	yes	ObserveTrial
+ObserveLineScale	src/ObserveLineScale.lean	57	yes	ObservePerturb
+ObserveLip	src/ObserveLip.lean	41	yes	ObserveMean
+ObserveLocal	src/ObserveLocal.lean	37	yes	ObserveScale
+ObserveLoss	src/ObserveLoss.lean	63	yes	ObserveGoal
+ObserveMain	src/ObserveMain.lean	59	yes	ObserveCore
+ObserveMatrix	src/ObserveMatrix.lean	53	yes	FluctuationMatrixDepth
+ObserveMatrixPoint	src/ObserveMatrixPoint.lean	69	yes	ObserveTiny
+ObserveMatrixRows	src/ObserveMatrixRows.lean	53	yes	ObserveOffset
+ObserveMaximum	src/ObserveMaximum.lean	49	yes	ObserveAny
+ObserveMean	src/ObserveMean.lean	53	yes	ObserveWeight
+ObserveMeanRows	src/ObserveMeanRows.lean	45	yes	FluctuationScarce, FluctuationTransfer, ObserveCompare
+ObserveMeasured	src/ObserveMeasured.lean	57	yes	ObserveWeighted
+ObserveMotionDepth	src/ObserveMotionDepth.lean	50	yes	ObserveDepth
+ObserveNames	src/ObserveNames.lean	66	yes	ObserveJoint
+ObserveNear	src/ObserveNear.lean	43	yes	ObserveLocal
+ObserveNearLow	src/ObserveNearLow.lean	54	yes	ObserveNear
+ObserveNested	src/ObserveNested.lean	64	yes	ObserveBox
+ObserveNormal	src/ObserveNormal.lean	58	yes	FluctuationScarce, FluctuationTransfer, ObserveRows
+ObserveNumbers	src/ObserveNumbers.lean	63	yes	ObserveHorizontal
+ObserveOffset	src/ObserveOffset.lean	98	yes	ObserveAvoid
+ObserveOrbit	src/ObserveOrbit.lean	61	yes	ObserveInterpolation
+ObservePack	src/ObservePack.lean	79	yes	ObserveNames
+ObservePaint	src/ObservePaint.lean	40	yes	ObserveHResult
+ObserveParameters	src/ObserveParameters.lean	45	yes	ObserveUse
+ObserveParent	src/ObserveParent.lean	71	yes	ObserveChildren
+ObserveParentActive	src/ObserveParentActive.lean	52	yes	ObserveParent
+ObserveParentAll	src/ObserveParentAll.lean	65	yes	ObserveChildResult
+ObserveParentGrid	src/ObserveParentGrid.lean	76	yes	ObserveParentActive
+ObserveParentResult	src/ObserveParentResult.lean	56	yes	ObserveParentAll
+ObservePayment	src/ObservePayment.lean	53	yes	ObserveSmall
+ObservePenalty	src/ObservePenalty.lean	31	yes	ObserveSubset
+ObservePerturb	src/ObservePerturb.lean	73	yes	ObserveLineParam
+ObservePlain	src/ObservePlain.lean	58	yes	ObserveInput
+ObservePlan	src/ObservePlan.lean	72	yes	ObserveRates
+ObservePower	src/ObservePower.lean	41	yes	ObserveLazy
+ObserveProduct	src/ObserveProduct.lean	43	yes	ObserveFactors
+ObserveProfile	src/ObserveProfile.lean	90	yes	ObserveTrial
+ObserveProjection	src/ObserveProjection.lean	64	yes	ObserveFinite
+ObserveRates	src/ObserveRates.lean	59	yes	ObserveRoom
+ObserveReady	src/ObserveReady.lean	65	yes	ObserveStar
+ObserveRepaint	src/ObserveRepaint.lean	54	yes	ObserveFinish
+ObserveRepeated	src/ObserveRepeated.lean	66	yes	ObserveLineHit
+ObserveReserve	src/ObserveReserve.lean	48	yes	ObserveCut
+ObserveResidual	src/ObserveResidual.lean	39	yes	ObserveProduct
+ObserveResolve	src/ObserveResolve.lean	38	yes	ObserveLaw
+ObserveRoom	src/ObserveRoom.lean	51	yes	ObserveInequalities
+ObserveRowClose	src/ObserveRowClose.lean	75	yes	ObserveBaseRow
+ObserveRows	src/ObserveRows.lean	67	yes	FluctuationScarce, FluctuationTransfer, ObserveMeasured
+ObserveRules	src/ObserveRules.lean	59	yes	ObserveSix
+ObserveSample	src/ObserveSample.lean	47	yes	ObserveFamily
+ObserveScalar	src/ObserveScalar.lean	50	yes	ObserveAction
+ObserveScale	src/ObserveScale.lean	42	yes	ObserveWidth
+ObserveSchedule	src/ObserveSchedule.lean	66	yes	ObserveStage
+ObserveSeries	src/ObserveSeries.lean	68	yes	ObserveSupply
+ObserveSix	src/ObserveSix.lean	61	yes	ObserveColumn
+ObserveSixBound	src/ObserveSixBound.lean	59	yes	ObserveBundle
+ObserveSmall	src/ObserveSmall.lean	62	yes	ObserveCoords
+ObserveStage	src/ObserveStage.lean	60	yes	ObserveBridge, ObserveBudget
+ObserveStar	src/ObserveStar.lean	66	yes	ObservePlain
+ObserveSubset	src/ObserveSubset.lean	54	yes	ObserveSample
+ObserveSum	src/ObserveSum.lean	62	yes	ObserveLip
+ObserveSupply	src/ObserveSupply.lean	66	yes	ObserveReserve
+ObserveTest	src/ObserveTest.lean	50	yes	ObserveChartBound
+ObserveTestSum	src/ObserveTestSum.lean	55	yes	ObserveTest
+ObserveThree	src/ObserveThree.lean	45	yes	ObservePower
+ObserveTiny	src/ObserveTiny.lean	70	yes	ObserveGrid
+ObserveTransform	src/ObserveTransform.lean	53	yes	ObserveNested
+ObserveTrial	src/ObserveTrial.lean	60	yes	ObserveAllowed
+ObserveUnits	src/ObserveUnits.lean	38	yes	ObserveParameters
+ObserveUse	src/ObserveUse.lean	38	yes	ObserveWindow
+ObserveVertexMap	src/ObserveVertexMap.lean	57	yes	ObserveEndpoints
+ObserveWeight	src/ObserveWeight.lean	50	yes	ColorMenu
+ObserveWeighted	src/ObserveWeighted.lean	58	yes	ObserveChoose
+ObserveWidth	src/ObserveWidth.lean	41	yes	ObserveTestSum
+ObserveWindow	src/ObserveWindow.lean	39	yes	ObserveNearLow
+ParameterLine	prior/ParameterLine.lean	106	yes	DenseMaps
+PencilAlgebra	src/PencilAlgebra.lean	83	yes	FRMomEnergyRow
+PencilAlgebraBasis	src/PencilAlgebraBasis.lean	88	yes	ChartOps, PencilAlgebra
+PencilAlgebraPair	src/PencilAlgebraPair.lean	65	yes	JointAverage, PencilAlgebraWindow
+PencilAlgebraWindow	src/PencilAlgebraWindow.lean	141	yes	PencilAlgebraBasis, SignedCutSkip, VecBasicNorm
+PencilAll	src/PencilAll.lean	114	yes	PencilTargets
+PencilCommon	src/PencilCommon.lean	124	yes	PencilTrianglesAny, PencilTriple, RayChosen
+PencilMerge	src/PencilMerge.lean	115	yes	ChartCertRows, PencilCommon
+PencilNine	src/PencilNine.lean	126	yes	PencilMerge
+PencilPrepared	src/PencilPrepared.lean	113	yes	PencilPrice
+PencilPrice	src/PencilPrice.lean	101	yes	PencilAll, ResidualEarly
+PencilTargets	src/PencilTargets.lean	130	yes	PencilNine
+PencilTriangles	src/PencilTriangles.lean	156	yes	PencilTrianglesFrame, PencilTrianglesMotion
+PencilTrianglesAny	src/PencilTrianglesAny.lean	97	yes	ChartCert, MoveVertexCover, PencilTriangles
+PencilTrianglesFrame	src/PencilTrianglesFrame.lean	150	yes	ResidualSides
+PencilTrianglesMotion	src/PencilTrianglesMotion.lean	118	yes	ResidualSides
+PencilTriple	src/PencilTriple.lean	98	yes	JointCombine, PencilAlgebraPair
+Plateau	src/Plateau.lean	118	yes	ChartNetStage, FolnerBridgeStages, Intervals
+PoleAffine	src/PoleAffine.lean	79	yes	ChartPlanes, ChildBaseAffine, PoleTransport
+PoleAggregate	src/PoleAggregate.lean	122	yes	FRAvg, FROddDefs
+PoleAllLocal	src/PoleAllLocal.lean	79	yes	PoleUniform
+PoleAnchor	src/PoleAnchor.lean	58	yes	PoleContext
+PoleAnchorTest	src/PoleAnchorTest.lean	88	yes	PoleAnchor
+PoleAverage	src/PoleAverage.lean	74	yes	FRAvg
+PoleAxisFinish	src/PoleAxisFinish.lean	101	yes	PoleAxisSamples
+PoleAxisOffer	src/PoleAxisOffer.lean	87	yes	PoleAxisPrice
+PoleAxisPrice	src/PoleAxisPrice.lean	75	yes	PoleIntegrate
+PoleAxisSamples	src/PoleAxisSamples.lean	56	yes	PoleAxisOffer
+PoleBudget	src/PoleBudget.lean	56	yes	PoleContract
+PoleChild	src/PoleChild.lean	90	yes	ChildMarkers, PoleCoordinates, SupportWindow
+PoleChoices	src/PoleChoices.lean	71	yes	PoleFrame
+PoleColors	src/PoleColors.lean	72	yes	PoleStep, StarsProfileLine
+PoleCombine	src/PoleCombine.lean	82	yes	PoleRecur
+PoleConstant	src/PoleConstant.lean	59	yes	PoleContext
+PoleContext	src/PoleContext.lean	128	yes	PoleBudget
+PoleContract	src/PoleContract.lean	60	yes	GroupHorizontal
+PoleCoordinates	src/PoleCoordinates.lean	73	yes	PolePartner
+PoleDensity	src/PoleDensity.lean	68	yes	StarsProfileSelect, VecClipRaw
+PoleDepth	src/PoleDepth.lean	105	yes	ChartOps, PolePath
+PoleEither	src/PoleEither.lean	58	yes	PoleAxisFinish, PoleConstant
+PoleFit	src/PoleFit.lean	40	yes	PoleNamed, PolePrice
+PoleFlat	src/PoleFlat.lean	59	yes	PoleLoss, WordPlateau
+PoleFrame	src/PoleFrame.lean	91	yes	PoleEither
+PoleIncidence	src/PoleIncidence.lean	70	yes	PoleRayExclusion, SupportSeed
+PoleIndex	src/PoleIndex.lean	69	yes	PoleCombine
+PoleIntegrate	src/PoleIntegrate.lean	108	yes	PoleRare
+PoleLoss	src/PoleLoss.lean	95	yes	PoleAverage
+PoleMany	src/PoleMany.lean	67	yes	PoleFlat
+PoleMarch	src/PoleMarch.lean	88	yes	PoleDepth
+PoleNamed	src/PoleNamed.lean	111	yes	PoleChild
+PolePairs	src/PolePairs.lean	85	yes	PoleAffine
+PolePartner	src/PolePartner.lean	79	yes	PoleIncidence
+PolePath	src/PolePath.lean	105	yes	CRTSmall, PoleColors
+PolePrice	src/PolePrice.lean	85	yes	PoleChild
+PolePriceLocal	src/PolePriceLocal.lean	53	yes	PoleIndex
+PoleRare	src/PoleRare.lean	70	yes	PoleAnchorTest
+PoleRayExclusion	src/PoleRayExclusion.lean	83	yes	PencilNine, PoleMarch, PoleWitness
+PoleRecur	src/PoleRecur.lean	96	yes	PoleChoices
+PoleReflection	src/PoleReflection.lean	82	yes	PoleAllLocal
+PoleReturn	src/PoleReturn.lean	71	yes	PolePairs
+PoleStep	src/PoleStep.lean	93	yes	FRPolePair, PoleAffine
+PoleSupport	src/PoleSupport.lean	57	yes	PoleFit
+PoleTransport	src/PoleTransport.lean	47	yes	PoleDensity, PoleMany
+PoleUniform	src/PoleUniform.lean	74	yes	PolePriceLocal
+PoleWindowLocal	src/PoleWindowLocal.lean	71	yes	PoleReflection
+PoleWitness	src/PoleWitness.lean	90	yes	PoleReturn
+PrescribedRoot	prior/PrescribedRoot.lean	65	yes	MainTheorem
+Prime	src/Prime.lean	26	yes	
+PullbackDegree	prior/PullbackDegree.lean	104	yes	FullProof
+QuadraticCost	src/QuadraticCost.lean	69	yes	QuadraticCount
+QuadraticCount	src/QuadraticCount.lean	81	yes	QuadraticReturn
+QuadraticExclusion	src/QuadraticExclusion.lean	59	yes	QuadraticCost
+QuadraticOff	src/QuadraticOff.lean	66	yes	QuadraticShift
+QuadraticRatios	src/QuadraticRatios.lean	61	yes	QuadraticOff
+QuadraticReturn	src/QuadraticReturn.lean	87	yes	QuadraticRatios
+QuadraticShift	src/QuadraticShift.lean	74	yes	FixedBase
+Radius	src/Radius.lean	47	yes	Schedule
+Rank	src/Rank.lean	110	yes	MainTheorem
+RankClasses	src/RankClasses.lean	134	yes	Rank
+RankDegree	src/RankDegree.lean	121	yes	RankClasses
+RankFormula	src/RankFormula.lean	39	yes	CofactorDefs, RankDegree
+RankGeometry	src/RankGeometry.lean	77	yes	Cofactor, RankFormula
+RawStage	src/RawStage.lean	117	yes	ChartNetStage, FRPoleStage, FolnerBridgeBranch
+RayCanonical	src/RayCanonical.lean	61	yes	RayChosen, RayCountCombined, RayInitialTolerance
+RayChosen	src/RayChosen.lean	97	yes	RayInitialEntry, RayPatternStage, RaySequence
+RayComplete	src/RayComplete.lean	71	yes	BranchRoute, RayCanonical
+RayCount	src/RayCount.lean	150	yes	RayCountLower
+RayCountCombined	src/RayCountCombined.lean	126	yes	RayCountWork, RayInitialEntry, RayInitialParams, RayPattern
+RayCountEnd	src/RayCountEnd.lean	142	yes	RayCountEnergy, RayInitialThird
+RayCountEnergy	src/RayCountEnergy.lean	156	yes	RayCountTable, RayInitialControl
+RayCountExceptions	src/RayCountExceptions.lean	127	yes	RayCountEnd, RayPatternIndices
+RayCountHits	src/RayCountHits.lean	114	yes	RayCountLower, StarsLone
+RayCountLower	src/RayCountLower.lean	155	yes	FRMomSample
+RayCountMotion	src/RayCountMotion.lean	102	yes	MoveVertexRay, RayCountHits, Stars
+RayCountRatio	src/RayCountRatio.lean	168	yes	RayCountTransport
+RayCountTable	src/RayCountTable.lean	160	yes	RayCountMotion, RayCountRatio, RayInitialPair
+RayCountTransport	src/RayCountTransport.lean	99	yes	RayCount
+RayCountWork	src/RayCountWork.lean	94	yes	RayCountExceptions, RayInitialRich, RayPatternTable
+RayInitial	src/RayInitial.lean	59	no	RayInitialEntry, RayInitialParams, RayInitialTolerance
+RayInitialControl	src/RayInitialControl.lean	95	yes	RayCountHits, RayInitialScalar
+RayInitialDefs	src/RayInitialDefs.lean	58	yes	MoveVertexRayInput, RayCountHits, RayLawDefs
+RayInitialEnergy	src/RayInitialEnergy.lean	125	yes	RayInitialEnergyDefs
+RayInitialEnergyDefs	src/RayInitialEnergyDefs.lean	37	yes	RayInitialControl, RayLawOperations, RayMatrixChange
+RayInitialEntry	src/RayInitialEntry.lean	68	yes	RayInitialRich, RayOuter
+RayInitialLoss	src/RayInitialLoss.lean	116	yes	NetAccounting, RayInitialControl
+RayInitialPair	src/RayInitialPair.lean	122	yes	RayInitialDefs
+RayInitialParams	src/RayInitialParams.lean	48	yes	RayInitialLoss, RayMatrixParams
+RayInitialRich	src/RayInitialRich.lean	140	yes	RayCountEnd, RayInitialLoss, RayInitialTransport
+RayInitialScalar	src/RayInitialScalar.lean	101	yes	RayMatrixDefs
+RayInitialThird	src/RayInitialThird.lean	94	yes	RayInitialControl, RayLawOperations, RayMatrixChange, RayPatternLaw
+RayInitialTolerance	src/RayInitialTolerance.lean	62	yes	MoveVertexBudget
+RayInitialTransport	src/RayInitialTransport.lean	141	yes	RayInitialDefs
+RayLaw	src/RayLaw.lean	84	yes	RayLawPush
+RayLawAverage	src/RayLawAverage.lean	117	yes	RayLawScalar
+RayLawBoundary	src/RayLawBoundary.lean	138	yes	FRMomEnergyLaw, Folner
+RayLawDefs	src/RayLawDefs.lean	56	yes	FRMomEnergyLaw
+RayLawOperations	src/RayLawOperations.lean	112	yes	MarksOps, RayLawDefs, RayMatrixDefs
+RayLawPush	src/RayLawPush.lean	107	yes	RayLawAverage, RayLawDefs
+RayLawSampler	src/RayLawSampler.lean	106	yes	RayLaw, RayPatternSetup, StarsScalarCost
+RayLawScalar	src/RayLawScalar.lean	149	yes	RayLawBoundary
+RayMatrix	src/RayMatrix.lean	80	yes	RayMatrixGain
+RayMatrixAffine	src/RayMatrixAffine.lean	76	yes	RayLaw, RayMatrixDefs
+RayMatrixApply	src/RayMatrixApply.lean	38	no	RayMatrixPrefix
+RayMatrixChange	src/RayMatrixChange.lean	149	yes	RayMatrixDefs, VecBasicMix
+RayMatrixCore	src/RayMatrixCore.lean	127	yes	VecTreeLaw
+RayMatrixCover	src/RayMatrixCover.lean	99	yes	RayMatrixCore
+RayMatrixDefs	src/RayMatrixDefs.lean	75	yes	RayLawDefs, RayMatrixCore
+RayMatrixDensity	src/RayMatrixDensity.lean	132	yes	RayMatrixEndpoints
+RayMatrixEndpoints	src/RayMatrixEndpoints.lean	117	yes	RayMatrixError
+RayMatrixError	src/RayMatrixError.lean	82	yes	RayMatrixVariance
+RayMatrixGain	src/RayMatrixGain.lean	105	yes	RayMatrixDensity, RayMatrixPair
+RayMatrixMoves	src/RayMatrixMoves.lean	96	yes	RayMatrixNet
+RayMatrixNet	src/RayMatrixNet.lean	73	yes	RayMatrixChange, RayMatrixCover
+RayMatrixPair	src/RayMatrixPair.lean	69	yes	RayMatrixEndpoints
+RayMatrixParams	src/RayMatrixParams.lean	67	yes	CRTArithmetic, RayMatrix
+RayMatrixPrefix	src/RayMatrixPrefix.lean	100	yes	RayMatrixParams, RayMatrixStages
+RayMatrixStages	src/RayMatrixStages.lean	98	yes	CRTArithmetic, CRTSmall, MarksBudgetDepth, RayMatrixAffine
+RayMatrixVariance	src/RayMatrixVariance.lean	107	yes	RayMatrixMoves
+RayOuter	src/RayOuter.lean	121	yes	RayInitialEnergy, RayLaw, RayPatternDepth, RayStage
+RayPattern	src/RayPattern.lean	75	yes	RayPatternStage
+RayPatternAlgebra	src/RayPatternAlgebra.lean	133	yes	LocalEightArrayLines
+RayPatternBridge	src/RayPatternBridge.lean	91	yes	RayPatternDepth
+RayPatternChart	src/RayPatternChart.lean	81	yes	RayPatternAlgebra
+RayPatternCount	src/RayPatternCount.lean	130	yes	RayPatternWord
+RayPatternDepth	src/RayPatternDepth.lean	100	yes	RayPatternCount
+RayPatternFew	src/RayPatternFew.lean	106	yes	RayCountRatio, RayPatternBridge
+RayPatternForce	src/RayPatternForce.lean	114	yes	RayPatternChart
+RayPatternIndices	src/RayPatternIndices.lean	71	yes	RayMatrixAffine, RayPatternSetup
+RayPatternLaw	src/RayPatternLaw.lean	141	yes	RayLaw, RayMatrixDefs, RayPatternForce
+RayPatternMovers	src/RayPatternMovers.lean	40	no	RayInitialThird, RayOuter, RayPattern
+RayPatternSetup	src/RayPatternSetup.lean	105	yes	RayMatrix, RayPatternFew
+RayPatternStage	src/RayPatternStage.lean	121	yes	RayLawSampler, RayMatrixPrefix, RayPatternTable
+RayPatternTable	src/RayPatternTable.lean	114	yes	RayCountTable, RayMatrixParams, RayPatternIndices, WordRays
+RayPatternWord	src/RayPatternWord.lean	125	yes	RayPatternLaw
+RaySequence	src/RaySequence.lean	107	yes	RayOuter
+RayStage	src/RayStage.lean	113	yes	RayCountEnergy, WordPlateau
+Readings	src/Readings.lean	165	yes	AlignmentRates
+RegularBound	src/RegularBound.lean	120	yes	RegularRates
+RegularOffer	src/RegularOffer.lean	112	yes	AdaptiveChart, PencilPrepared
+RegularOrder	src/RegularOrder.lean	67	yes	RegularBound
+RegularPrice	src/RegularPrice.lean	127	yes	RegularOffer
+RegularRates	src/RegularRates.lean	124	yes	RegularPrice
+Residual	src/Residual.lean	101	yes	ResidualRounded
+ResidualAdaptive	src/ResidualAdaptive.lean	86	yes	ResidualPlaces
+ResidualAllocate	src/ResidualAllocate.lean	97	yes	ResidualDesign
+ResidualBall	src/ResidualBall.lean	146	yes	ResidualCells, ResidualProductTV
+ResidualBallMesh	src/ResidualBallMesh.lean	142	yes	ResidualBallPack, ResidualProductBox
+ResidualBallPack	src/ResidualBallPack.lean	86	yes	ResidualBall
+ResidualBatch	src/ResidualBatch.lean	175	yes	ResidualFrame
+ResidualBox	src/ResidualBox.lean	181	yes	ResidualCoupling, ResidualPad
+ResidualCells	src/ResidualCells.lean	203	yes	ResidualSample, ResidualWrap
+ResidualChart	src/ResidualChart.lean	88	yes	ResidualLocal
+ResidualComponents	src/ResidualComponents.lean	182	yes	ResidualBox
+ResidualCoupling	src/ResidualCoupling.lean	115	yes	ResidualExceptions, VecTreeMatch
+ResidualCover	src/ResidualCover.lean	116	yes	ResidualRule
+ResidualDesign	src/ResidualDesign.lean	83	yes	ResidualMeasure, ResidualMotion
+ResidualDisc	src/ResidualDisc.lean	403	yes	
+ResidualDiscBridge	src/ResidualDiscBridge.lean	66	yes	ResidualDisc, ResidualProductTV, ResidualSample
+ResidualDiscCells	src/ResidualDiscCells.lean	41	yes	ResidualCells, ResidualDisc
+ResidualDiscCompare	src/ResidualDiscCompare.lean	55	yes	ResidualDiscCells
+ResidualDiscRefine	src/ResidualDiscRefine.lean	52	yes	ResidualDiscBridge, ResidualProductBox
+ResidualEarly	src/ResidualEarly.lean	128	yes	ResidualChart
+ResidualExceptions	src/ResidualExceptions.lean	109	yes	ResidualReserve
+ResidualExperiment	src/ResidualExperiment.lean	96	yes	ResidualProgram, VecTreePair
+ResidualFrame	src/ResidualFrame.lean	126	yes	CRTLatticeChecks, ResidualSize
+ResidualHierarchy	src/ResidualHierarchy.lean	90	yes	ResidualRegular
+ResidualInflate	src/ResidualInflate.lean	145	yes	ResidualBall, ResidualOrbit
+ResidualLaw	src/ResidualLaw.lean	189	yes	VecTreeRows
+ResidualLocal	src/ResidualLocal.lean	106	yes	ResidualHierarchy
+ResidualMatched	src/ResidualMatched.lean	117	yes	CRTLatticeRelative, ResidualTarget
+ResidualMeasure	src/ResidualMeasure.lean	122	yes	ResidualShift
+ResidualMotion	src/ResidualMotion.lean	141	yes	ResidualComponents
+ResidualNeed	src/ResidualNeed.lean	100	yes	ResidualWindow
+ResidualOrbit	src/ResidualOrbit.lean	122	yes	ResidualShift
+ResidualPad	src/ResidualPad.lean	142	yes	ResidualProductMesh
+ResidualPair	src/ResidualPair.lean	69	yes	ResidualSchedule
+ResidualPlaces	src/ResidualPlaces.lean	94	yes	ResidualSigned, SignedCutExperiment
+ResidualPrice	src/ResidualPrice.lean	72	yes	ResidualMotion
+ResidualProduct	src/ResidualProduct.lean	127	yes	ResidualProductPi, ResidualSample
+ResidualProductAffine	src/ResidualProductAffine.lean	78	yes	ResidualProductTotal
+ResidualProductBox	src/ResidualProductBox.lean	123	yes	ResidualProduct
+ResidualProductCells	src/ResidualProductCells.lean	171	yes	ResidualBall, ResidualDiscCompare, ResidualProductUniform
+ResidualProductMesh	src/ResidualProductMesh.lean	115	yes	ResidualBallMesh, ResidualDiscRefine, ResidualProductStability
+ResidualProductMix	src/ResidualProductMix.lean	54	yes	ResidualProduct
+ResidualProductPair	src/ResidualProductPair.lean	88	yes	ResidualProductBox, ResidualProductMix
+ResidualProductPi	src/ResidualProductPi.lean	67	yes	ResidualProductTV
+ResidualProductPrincipal	src/ResidualProductPrincipal.lean	63	yes	ResidualProductCells, ResidualRealize
+ResidualProductStability	src/ResidualProductStability.lean	88	yes	ResidualProductAffine
+ResidualProductTV	src/ResidualProductTV.lean	90	yes	
+ResidualProductTotal	src/ResidualProductTotal.lean	105	yes	ResidualProductPrincipal, ResidualShift
+ResidualProductUniform	src/ResidualProductUniform.lean	100	yes	ResidualCells, ResidualProductPair
+ResidualProgram	src/ResidualProgram.lean	125	yes	CRTLatticeCommon, ResidualAllocate, ResidualBatch
+ResidualQuadratic	src/ResidualQuadratic.lean	146	yes	ResidualLaw
+ResidualRates	src/ResidualRates.lean	136	yes	ResidualAdaptive, StarsCert
+ResidualRealize	src/ResidualRealize.lean	171	yes	ResidualCells, ResidualProductBox, ResidualProductMix
+ResidualRegular	src/ResidualRegular.lean	131	yes	ResidualRates
+ResidualReserve	src/ResidualReserve.lean	137	yes	ResidualInflate, ResidualProductAffine
+ResidualRounded	src/ResidualRounded.lean	112	yes	ResidualTransfer
+ResidualRule	src/ResidualRule.lean	91	yes	CRTLatticeBranch, CRTLatticeTreeCost, ResidualWindow
+ResidualSample	src/ResidualSample.lean	133	yes	ResidualRounded
+ResidualSchedule	src/ResidualSchedule.lean	190	yes	CRTLatticeBatch, ResidualMatched
+ResidualShift	src/ResidualShift.lean	105	yes	ResidualRealize
+ResidualSides	src/ResidualSides.lean	77	yes	CRTLatticeTree, ResidualCover
+ResidualSigned	src/ResidualSigned.lean	101	yes	ResidualSignedTree
+ResidualSignedCost	src/ResidualSignedCost.lean	94	yes	CRTLatticePlan, ResidualSides, ResidualSpectralCost
+ResidualSignedTree	src/ResidualSignedTree.lean	106	yes	ResidualSignedCost
+ResidualSize	src/ResidualSize.lean	134	yes	ResidualDesign
+ResidualSpectralCost	src/ResidualSpectralCost.lean	99	yes	CRTLatticePlanData, ResidualNeed
+ResidualTarget	src/ResidualTarget.lean	132	yes	CRTLatticeBounds, ResidualExperiment
+ResidualTransfer	src/ResidualTransfer.lean	131	yes	ResidualVariance
+ResidualVariance	src/ResidualVariance.lean	129	yes	ResidualQuadratic
+ResidualWindow	src/ResidualWindow.lean	113	yes	CRTLatticeSchedule, FRMomEnergyTree, ResidualWords, SpectralGenerate
+ResidualWords	src/ResidualWords.lean	99	yes	ResidualPair, SpectralPrepared
+ResidualWrap	src/ResidualWrap.lean	259	yes	FRDrawJoint, Residual
+RestrictedPartition	prior/RestrictedPartition.lean	61	yes	FullProof
+Result	src/Result.lean	271	yes	ArchFinish, CofactorOrder, LocalHesseConcrete
+ReturnAffine	src/ReturnAffine.lean	67	yes	ReturnTurns
+ReturnAligned	src/ReturnAligned.lean	72	yes	ReturnAffine
+ReturnAxis	src/ReturnAxis.lean	84	yes	StarTriple
+ReturnBase	src/ReturnBase.lean	49	yes	ReturnBranch
+ReturnBranch	src/ReturnBranch.lean	88	yes	ReturnProject
+ReturnCarry	src/ReturnCarry.lean	67	yes	ReturnMotion
+ReturnClock	src/ReturnClock.lean	75	yes	ReturnParts
+ReturnConflict	src/ReturnConflict.lean	49	yes	ReturnFull
+ReturnConstant	src/ReturnConstant.lean	63	yes	ReturnCarry
+ReturnFace	src/ReturnFace.lean	75	yes	ReturnFour
+ReturnFollow	src/ReturnFollow.lean	63	yes	ReturnRates
+ReturnFour	src/ReturnFour.lean	72	yes	ReturnMain
+ReturnFull	src/ReturnFull.lean	65	yes	ReturnStep
+ReturnMain	src/ReturnMain.lean	97	yes	ReturnClock, ReturnPair
+ReturnMotion	src/ReturnMotion.lean	61	yes	ReturnScale
+ReturnNested	src/ReturnNested.lean	39	yes	ReturnAxis
+ReturnPair	src/ReturnPair.lean	92	yes	ReturnParts
+ReturnParts	src/ReturnParts.lean	104	yes	ReturnAligned
+ReturnPieces	src/ReturnPieces.lean	65	yes	ReturnFollow
+ReturnProject	src/ReturnProject.lean	54	yes	ReturnTracks
+ReturnRates	src/ReturnRates.lean	59	yes	ReturnBase
+ReturnScale	src/ReturnScale.lean	62	yes	ReturnNested
+ReturnSimultaneous	src/ReturnSimultaneous.lean	77	yes	ReturnFace
+ReturnStep	src/ReturnStep.lean	59	yes	ReturnConstant
+ReturnTracks	src/ReturnTracks.lean	46	yes	ReturnConflict
+ReturnTurns	src/ReturnTurns.lean	54	yes	ReturnPieces
+ReturnWidth	src/ReturnWidth.lean	67	yes	ReturnSimultaneous
+Scales	src/Scales.lean	180	yes	CRTJoint, ChartJoint, Depth, Fixed, FolnerTableRows, LocalHesseCRT, LocalHesseCandidates, LocalHesseConcrete, NetConclusion
+Schedule	src/Schedule.lean	351	yes	Menus
+SecondWindow	src/SecondWindow.lean	148	yes	FRPoleBudget, FRPoleWindow, FirstWindow
+Separation	prior/Separation.lean	84	yes	Families
+SignedCut	src/SignedCut.lean	120	yes	SignedCutTable, VecClipDisjointDefs
+SignedCutAdaptive	src/SignedCutAdaptive.lean	79	yes	SignedCutClock
+SignedCutApply	src/SignedCutApply.lean	69	yes	SignedCutPack
+SignedCutBound	src/SignedCutBound.lean	87	yes	SignedCutIntegrate
+SignedCutBundle	src/SignedCutBundle.lean	94	yes	SignedCutFromPair, SignedCutSize
+SignedCutClock	src/SignedCutClock.lean	108	yes	SignedCutExternal
+SignedCutCommon	src/SignedCutCommon.lean	91	yes	SignedCutOffers, SignedCutStages, VecClipCuts
+SignedCutContracts	src/SignedCutContracts.lean	119	yes	SignedCutWindow, VecClipPlaces
+SignedCutDynamic	src/SignedCutDynamic.lean	124	yes	SignedCutSkip
+SignedCutExperiment	src/SignedCutExperiment.lean	85	yes	SignedCutAdaptive, SpectralPair
+SignedCutExternal	src/SignedCutExternal.lean	114	yes	SignedCutDynamic
+SignedCutFromPair	src/SignedCutFromPair.lean	56	yes	SignedCutPack, VecBasicProjection
+SignedCutIntegrate	src/SignedCutIntegrate.lean	121	yes	SignedCutScalar
+SignedCutMoments	src/SignedCutMoments.lean	181	yes	FRAvg
+SignedCutOffers	src/SignedCutOffers.lean	38	yes	SignedCutRates, VecBasicCommon
+SignedCutPack	src/SignedCutPack.lean	140	yes	SignedCut, VecClipDisjoint
+SignedCutRates	src/SignedCutRates.lean	76	yes	SignedCutApply
+SignedCutReplace	src/SignedCutReplace.lean	99	yes	SignedCutToggle, VecClipDisjoint
+SignedCutScalar	src/SignedCutScalar.lean	136	yes	SignedCutMoments
+SignedCutSelect	src/SignedCutSelect.lean	113	yes	SignedCutCommon
+SignedCutSize	src/SignedCutSize.lean	86	yes	SignedCutSelect, VecClipRates
+SignedCutSkip	src/SignedCutSkip.lean	119	yes	SignedCutBundle
+SignedCutSpectral	src/SignedCutSpectral.lean	80	yes	SignedCutFromPair, SignedCutReplace, SpectralCut
+SignedCutStages	src/SignedCutStages.lean	163	yes	SignedCutContracts, VecBasicCommon
+SignedCutTable	src/SignedCutTable.lean	128	yes	SignedCutBound, VecClip
+SignedCutToggle	src/SignedCutToggle.lean	92	yes	SignedCutMoments, SpectralDefs, VecBasicNorm
+SignedCutWindow	src/SignedCutWindow.lean	128	yes	CRTDepth, FRMomEnergyRow, SignedCutPack
+SpectralCut	src/SpectralCut.lean	129	yes	SignedCutTable, SpectralSlice
+SpectralDefs	src/SpectralDefs.lean	100	yes	VecBasic
+SpectralExperiment	src/SpectralExperiment.lean	134	yes	SpectralWordDepth
+SpectralGap	src/SpectralGap.lean	134	yes	SpectralCut
+SpectralGenerate	src/SpectralGenerate.lean	107	yes	SpectralPrepared, SpectralRadial
+SpectralGround	src/SpectralGround.lean	217	yes	SignedCutSkip, SpectralLift, SpectralProduct
+SpectralLead	src/SpectralLead.lean	97	yes	SpectralWord
+SpectralLift	src/SpectralLift.lean	105	yes	SpectralRelative
+SpectralMatch	src/SpectralMatch.lean	119	yes	SpectralLead
+SpectralOutput	src/SpectralOutput.lean	89	yes	SignedCutFromPair, SpectralGap, VecTreePair
+SpectralPair	src/SpectralPair.lean	72	yes	SpectralPoint, SpectralRequests, VecTreeTwo
+SpectralPieces	src/SpectralPieces.lean	26	yes	SpectralDefs
+SpectralPoint	src/SpectralPoint.lean	122	yes	SpectralOutput
+SpectralPositive	src/SpectralPositive.lean	195	yes	SpectralPieces, SpectralR
+SpectralPrepared	src/SpectralPrepared.lean	117	yes	SpectralExperiment
+SpectralProduct	src/SpectralProduct.lean	147	yes	SpectralRelative
+SpectralR	src/SpectralR.lean	62	yes	SpectralDefs, VecBasicMix
+SpectralRadial	src/SpectralRadial.lean	105	yes	CRTNorm, SpectralExperiment
+SpectralRelative	src/SpectralRelative.lean	99	yes	SignedCutWindow, SpectralRequests
+SpectralRequests	src/SpectralRequests.lean	106	yes	SignedCutSpectral, SpectralOutput
+SpectralScale	src/SpectralScale.lean	119	yes	SpectralMatch
+SpectralSlice	src/SpectralSlice.lean	132	yes	SpectralPositive
+SpectralWord	src/SpectralWord.lean	127	yes	SpectralGround, VecTreeLengths
+SpectralWordDepth	src/SpectralWordDepth.lean	115	yes	SpectralScale
+Stage	src/Stage.lean	131	yes	FolnerBridgeJoint, Observation
+StarDepth	src/StarDepth.lean	57	yes	StarMotion
+StarFactor	src/StarFactor.lean	47	yes	PoleCombine, PoleConstant
+StarJoin	src/StarJoin.lean	70	yes	StarDepth
+StarLocal	src/StarLocal.lean	96	yes	StarPole
+StarMatch	src/StarMatch.lean	90	yes	StarSync
+StarMotion	src/StarMotion.lean	68	yes	StarReflect
+StarPole	src/StarPole.lean	54	yes	StarTargets
+StarReflect	src/StarReflect.lean	49	yes	PoleReflection, StarFactor
+StarSync	src/StarSync.lean	67	yes	StarLocal
+StarTargets	src/StarTargets.lean	67	yes	PoleWindowLocal, StarJoin
+StarTriple	src/StarTriple.lean	92	yes	StarMatch
+Stars	src/Stars.lean	152	yes	StarsTransport
+StarsCert	src/StarsCert.lean	540	yes	FolnerBridgeCert, MarksBudgetDepth, StarsGlobal
+StarsCost	src/StarsCost.lean	84	yes	StarsPlan
+StarsCutoff	src/StarsCutoff.lean	124	yes	StarsTheorem, VecClipDisjointDefs
+StarsExclusion	src/StarsExclusion.lean	113	yes	StarsHeavy, StarsProfileLine, StarsScalars
+StarsExclusionAll	src/StarsExclusionAll.lean	91	yes	FluctuationH, StarsExclusionRows
+StarsExclusionRows	src/StarsExclusionRows.lean	120	yes	FluctuationDepth, StarsExclusion, StarsScalarGap
+StarsFrame	src/StarsFrame.lean	135	yes	StarsProfileLine, StarsScalars
+StarsGeometry	src/StarsGeometry.lean	73	yes	StarsExclusion, StarsGeometryData
+StarsGeometryData	src/StarsGeometryData.lean	98	yes	FRMomEnergyRare, StarsFrame
+StarsGlobal	src/StarsGlobal.lean	144	yes	StarsCutoff
+StarsHash	src/StarsHash.lean	168	yes	FRAvg
+StarsHeavy	src/StarsHeavy.lean	103	yes	StarsHeavyMass
+StarsHeavyBasic	src/StarsHeavyBasic.lean	97	yes	StarsProfileData
+StarsHeavyMass	src/StarsHeavyMass.lean	114	yes	StarsHeavyBasic
+StarsLone	src/StarsLone.lean	114	yes	LocalCounts, TableExpanded
+StarsOps	src/StarsOps.lean	115	yes	CRTSmall, StarsLone
+StarsPlan	src/StarsPlan.lean	128	yes	StarsExclusionAll, StarsGeometry, StarsScalarCost
+StarsProfileCompare	src/StarsProfileCompare.lean	160	yes	StarsProfileSelect
+StarsProfileCounts	src/StarsProfileCounts.lean	77	yes	StarsProfileData, StarsVariance
+StarsProfileData	src/StarsProfileData.lean	48	yes	StarsProfilePair
+StarsProfileDepth	src/StarsProfileDepth.lean	134	yes	Growth, StarsProfileCounts, StarsRows
+StarsProfileLaw	src/StarsProfileLaw.lean	183	yes	FRMomEnergyLaw
+StarsProfileLine	src/StarsProfileLine.lean	94	yes	LocalEightArrayLines, StarsProfileCompare
+StarsProfilePair	src/StarsProfilePair.lean	108	yes	StarsProfileLaw
+StarsProfileSelect	src/StarsProfileSelect.lean	155	yes	StarsProfileDepth, VecBasicTV
+StarsRows	src/StarsRows.lean	114	yes	FRMomEnergyVec, Stars
+StarsScalarCost	src/StarsScalarCost.lean	134	yes	Growth, StarsScalars
+StarsScalarGap	src/StarsScalarGap.lean	62	yes	StarsScalars
+StarsScalars	src/StarsScalars.lean	143	yes	FRBase
+StarsTheorem	src/StarsTheorem.lean	92	yes	StarsCost
+StarsTransport	src/StarsTransport.lean	133	yes	StarsHash, StarsOps
+StarsVariance	src/StarsVariance.lean	127	yes	StarsVarianceCore
+StarsVarianceCore	src/StarsVarianceCore.lean	131	yes	FRMomEnergyLaw
+SupportNames	src/SupportNames.lean	120	yes	ConfineCollect
+SupportPrice	src/SupportPrice.lean	158	yes	SupportNames
+SupportSeed	src/SupportSeed.lean	144	yes	ConfineEnergyLine, SupportedCopies, SupportedOnly
+SupportWindow	src/SupportWindow.lean	89	yes	LocalizationProblem, TransverseCost
+SupportedCopies	src/SupportedCopies.lean	95	yes	ChildPlane
+SupportedOnly	src/SupportedOnly.lean	72	yes	ChildPlane
+Table	src/Table.lean	177	yes	FRAvg, LocalEightArray, MotionOps
+TableExpanded	src/TableExpanded.lean	73	yes	Table
+TagActual	src/TagActual.lean	72	yes	TagRight
+TagAdaptive	src/TagAdaptive.lean	61	yes	TagReady
+TagAdaptiveFirst	src/TagAdaptiveFirst.lean	69	yes	TagRetainedCut, VecClipBounded
+TagAdaptiveKeep	src/TagAdaptiveKeep.lean	75	yes	TagRetainedCut, VecClipBounded
+TagAffine	src/TagAffine.lean	60	yes	TagTwoTranslations
+TagAffineAxis	src/TagAffineAxis.lean	63	yes	TagAffine
+TagAllRegular	src/TagAllRegular.lean	76	yes	TagPlaneMenu
+TagAxesRates	src/TagAxesRates.lean	65	yes	TagTwoAxes
+TagBaseExtend	src/TagBaseExtend.lean	97	yes	TagBaseShift, VecClipJoin
+TagBaseShift	src/TagBaseShift.lean	48	yes	TagAdaptiveKeep
+TagCarry	src/TagCarry.lean	45	yes	TagTransfer
+TagChart	src/TagChart.lean	100	yes	TagAdaptive
+TagCommon	src/TagCommon.lean	72	yes	TagHorizontal
+TagCompare	src/TagCompare.lean	85	yes	TagExtend
+TagDirection	src/TagDirection.lean	75	yes	TagTwoSquares
+TagDouble	src/TagDouble.lean	112	yes	TagSecondAdd
+TagDoubleBranch	src/TagDoubleBranch.lean	106	yes	TagDouble
+TagDoubleMenu	src/TagDoubleMenu.lean	89	yes	TagDoubleBranch
+TagDynamic	src/TagDynamic.lean	71	yes	TagCommon
+TagEnvelope	src/TagEnvelope.lean	55	yes	TagDirection
+TagExtend	src/TagExtend.lean	60	yes	TagSupply
+TagExternal	src/TagExternal.lean	74	yes	TagDynamic
+TagFinalStage	src/TagFinalStage.lean	39	yes	TagListFit
+TagFine	src/TagFine.lean	61	yes	TagSquareDifference
+TagFrame	src/TagFrame.lean	67	yes	TagRowLocal
+TagFrameFamily	src/TagFrameFamily.lean	63	yes	TagMoveCenter
+TagFrameLinear	src/TagFrameLinear.lean	47	yes	TagWide
+TagFresh	src/TagFresh.lean	71	yes	TagRefresh
+TagHomotheties	src/TagHomotheties.lean	53	yes	TagMulPrice
+TagHorizontal	src/TagHorizontal.lean	50	yes	TagMerge
+TagIndex	src/TagIndex.lean	91	yes	TagAffineAxis
+TagJoinAdd	src/TagJoinAdd.lean	55	yes	TagSquareAdd
+TagJoinMul	src/TagJoinMul.lean	55	yes	TagMulPool
+TagJoinPrice	src/TagJoinPrice.lean	98	yes	TagJoinAdd
+TagKeep	src/TagKeep.lean	54	yes	TagCarry
+TagLineConflict	src/TagLineConflict.lean	65	yes	TagFrameFamily
+TagListFit	src/TagListFit.lean	77	yes	TagStages
+TagMany	src/TagMany.lean	76	yes	TagMix
+TagMatch	src/TagMatch.lean	83	yes	TagTransport
+TagMatchCost	src/TagMatchCost.lean	60	yes	TagPad
+TagMatchData	src/TagMatchData.lean	76	yes	TagMatchCost
+TagMatchRows	src/TagMatchRows.lean	74	yes	TagLineConflict
+TagMenu	src/TagMenu.lean	76	yes	TagPlaneBranch
+TagMerge	src/TagMerge.lean	43	yes	LinearPlaces
+TagMix	src/TagMix.lean	52	yes	TagScalarAdd
+TagMoveCenter	src/TagMoveCenter.lean	57	yes	TagScalarJoin
+TagMulPool	src/TagMulPool.lean	53	yes	TagEnvelope
+TagMulPrice	src/TagMulPrice.lean	78	yes	TagJoinMul
+TagOffer	src/TagOffer.lean	90	yes	TagChart
+TagPad	src/TagPad.lean	50	yes	TagMatchRows
+TagPairData	src/TagPairData.lean	60	yes	TagRowSlice
+TagPairReady	src/TagPairReady.lean	66	yes	TagQuadraticFrame
+TagPlaneBranch	src/TagPlaneBranch.lean	102	yes	TagPlaneCost
+TagPlaneCost	src/TagPlaneCost.lean	62	yes	TagMany, TailScalar
+TagPlaneMenu	src/TagPlaneMenu.lean	85	yes	TagMenu
+TagQuadratic	src/TagQuadratic.lean	51	yes	TagFrameLinear
+TagQuadraticFrame	src/TagQuadraticFrame.lean	64	yes	TagQuadraticJoin
+TagQuadraticJoin	src/TagQuadraticJoin.lean	64	yes	TagQuadratic
+TagRead	src/TagRead.lean	76	yes	TagIndex
+TagReady	src/TagReady.lean	45	yes	TagWindows
+TagRefresh	src/TagRefresh.lean	88	yes	TagCompare
+TagRenew	src/TagRenew.lean	37	yes	TagFresh
+TagRetain	src/TagRetain.lean	59	yes	TagKeep
+TagRetainedCut	src/TagRetainedCut.lean	49	yes	TagRetain
+TagRight	src/TagRight.lean	53	yes	TagMatch
+TagRise	src/TagRise.lean	54	yes	TagScalar
+TagRootBranch	src/TagRootBranch.lean	91	yes	TagAllRegular
+TagRowCenter	src/TagRowCenter.lean	78	yes	TagRowSetup
+TagRowLocal	src/TagRowLocal.lean	87	yes	TagRowCenter
+TagRowSetup	src/TagRowSetup.lean	86	yes	TagAxesRates
+TagRowSlice	src/TagRowSlice.lean	62	yes	TagMatchData
+TagScalar	src/TagScalar.lean	41	yes	TagScalarPlan
+TagScalarAdd	src/TagScalarAdd.lean	78	yes	TagAdaptiveFirst, TagScalar
+TagScalarJoin	src/TagScalarJoin.lean	72	yes	TagHomotheties
+TagScalarPlan	src/TagScalarPlan.lean	93	yes	TagPairData
+TagSecondAdd	src/TagSecondAdd.lean	79	yes	TagRootBranch
+TagSharedIndex	src/TagSharedIndex.lean	80	yes	TagFine
+TagSquareAdd	src/TagSquareAdd.lean	90	yes	TagSquareScale
+TagSquareDifference	src/TagSquareDifference.lean	100	yes	TagJoinPrice
+TagSquareRates	src/TagSquareRates.lean	81	yes	TagSharedIndex
+TagSquareScale	src/TagSquareScale.lean	75	yes	TagPairReady
+TagSquareWindow	src/TagSquareWindow.lean	91	yes	TagSquareRates
+TagStage	src/TagStage.lean	103	yes	TagRenew
+TagStages	src/TagStages.lean	118	yes	TagRead
+TagSupply	src/TagSupply.lean	78	yes	TagOffer
+TagTransfer	src/TagTransfer.lean	71	yes	TagActual, VecClipSelected
+TagTransport	src/TagTransport.lean	60	yes	TagStage
+TagTwoAxes	src/TagTwoAxes.lean	69	yes	TagBaseExtend
+TagTwoSquares	src/TagTwoSquares.lean	58	yes	TagSquareWindow
+TagTwoTranslations	src/TagTwoTranslations.lean	76	yes	TagDoubleMenu
+TagWide	src/TagWide.lean	48	yes	TagFrame
+TagWindows	src/TagWindows.lean	70	yes	TagExternal
+TailAxesRates	src/TailAxesRates.lean	27	yes	TailPairReady
+TailDirection	src/TailDirection.lean	62	yes	TailTwoSquares
+TailFrameLinear	src/TailFrameLinear.lean	42	yes	TailLinearBound
+TailJoinPrice	src/TailJoinPrice.lean	89	yes	TailRowLocal
+TailLinearBound	src/TailLinearBound.lean	69	yes	TagRise
+TailMatchData	src/TailMatchData.lean	76	yes	TailMatchRows
+TailMatchRows	src/TailMatchRows.lean	46	yes	TailScalarJoin
+TailMulPrice	src/TailMulPrice.lean	81	yes	TailDirection
+TailPairData	src/TailPairData.lean	60	yes	TailRowSlice
+TailPairReady	src/TailPairReady.lean	64	yes	TailQuadraticFrame
+TailQuadraticFrame	src/TailQuadraticFrame.lean	67	yes	TailQuadraticJoin
+TailQuadraticJoin	src/TailQuadraticJoin.lean	63	yes	TailFrameLinear
+TailRowLocal	src/TailRowLocal.lean	73	yes	TailRowSetup
+TailRowSetup	src/TailRowSetup.lean	99	yes	TailAxesRates
+TailRowSlice	src/TailRowSlice.lean	65	yes	TailMatchData
+TailScalar	src/TailScalar.lean	43	yes	TailScalarPlan
+TailScalarJoin	src/TailScalarJoin.lean	64	yes	TailMulPrice
+TailScalarPlan	src/TailScalarPlan.lean	85	yes	TailPairData
+TailSharedIndex	src/TailSharedIndex.lean	56	yes	TailSquareDifference
+TailSquareDifference	src/TailSquareDifference.lean	72	yes	TailJoinPrice
+TailSquareWindow	src/TailSquareWindow.lean	84	yes	TailSharedIndex
+TailTwoSquares	src/TailTwoSquares.lean	61	yes	TailSquareWindow
+ThirdChart	src/ThirdChart.lean	132	yes	Plateau, ThirdGeometry
+ThirdComplete	src/ThirdComplete.lean	66	yes	ThirdStars, TwoCenter
+ThirdControl	src/ThirdControl.lean	107	yes	ThirdRates
+ThirdGeometry	src/ThirdGeometry.lean	126	yes	WeakExclusion
+ThirdRates	src/ThirdRates.lean	112	yes	AlignmentRates, ThirdChart
+ThirdStars	src/ThirdStars.lean	64	yes	LoneDilate, ThirdControl
+Transverse	src/Transverse.lean	115	yes	JointShifts, SupportPrice
+TransverseCost	src/TransverseCost.lean	84	yes	Transverse
+TwoCenter	src/TwoCenter.lean	104	yes	TwoCenterAverage, TwoCenterCost, VecClipTwo
+TwoCenterAverage	src/TwoCenterAverage.lean	109	yes	TwoCenterRatio, VecBasicProjection
+TwoCenterCost	src/TwoCenterCost.lean	120	yes	StarsCert
+TwoCenterDefs	src/TwoCenterDefs.lean	48	yes	Table
+TwoCenterRatio	src/TwoCenterRatio.lean	108	yes	StarsProfileDepth, TwoCenterDefs
+VecBasic	src/VecBasic.lean	191	yes	FRMomEnergyVec
+VecBasicCommon	src/VecBasicCommon.lean	144	yes	VecBasicProjection
+VecBasicConvolution	src/VecBasicConvolution.lean	112	yes	VecBasicJoint
+VecBasicFamily	src/VecBasicFamily.lean	177	yes	VecBasicMix
+VecBasicJoint	src/VecBasicJoint.lean	103	yes	VecBasicMin, VecClip, VecTreeDefs
+VecBasicMin	src/VecBasicMin.lean	113	yes	VecBasicFamily
+VecBasicMix	src/VecBasicMix.lean	134	yes	VecBasicNorm
+VecBasicNorm	src/VecBasicNorm.lean	133	yes	VecBasic
+VecBasicProfile	src/VecBasicProfile.lean	77	yes	VecBasicJoint
+VecBasicProjection	src/VecBasicProjection.lean	130	yes	VecBasicConvolution
+VecBasicTV	src/VecBasicTV.lean	75	yes	VecBasicProfile
+VecClip	src/VecClip.lean	136	yes	VecBasicMix, VecClipRaw
+VecClipBounded	src/VecClipBounded.lean	120	yes	SignedCutSize, VecClipSelected
+VecClipCarry	src/VecClipCarry.lean	101	yes	VecClipPieces
+VecClipCarryGround	src/VecClipCarryGround.lean	102	yes	SignedCutCommon, VecClipPack, VecClipRates
+VecClipConsistency	src/VecClipConsistency.lean	102	yes	VecClipRoot
+VecClipConsistentPlaces	src/VecClipConsistentPlaces.lean	89	yes	VecClipConsistency
+VecClipCuts	src/VecClipCuts.lean	78	yes	SignedCutRates, VecClipPlaces
+VecClipDisjoint	src/VecClipDisjoint.lean	150	yes	VecClipDisjointDefs
+VecClipDisjointDefs	src/VecClipDisjointDefs.lean	39	yes	VecClip
+VecClipFamily	src/VecClipFamily.lean	113	yes	VecClipDisjoint
+VecClipJoin	src/VecClipJoin.lean	118	yes	VecClipMatching, VecClipSelected
+VecClipMatching	src/VecClipMatching.lean	140	yes	VecBasicCommon, VecClipFamily
+VecClipPack	src/VecClipPack.lean	130	yes	SignedCutOffers, VecClipCarry
+VecClipPieces	src/VecClipPieces.lean	92	yes	VecClipConsistency
+VecClipPlaces	src/VecClipPlaces.lean	169	yes	CRTDepth, VecClipPool
+VecClipPool	src/VecClipPool.lean	118	yes	VecBasicJoint, VecClipDisjoint
+VecClipRates	src/VecClipRates.lean	222	yes	VecClipCuts
+VecClipRaw	src/VecClipRaw.lean	147	yes	FRPoleVector, VecBasic
+VecClipRecurrence	src/VecClipRecurrence.lean	113	yes	VecBasicNorm, VecClipRaw
+VecClipRoot	src/VecClipRoot.lean	119	yes	VecClipCuts, VecClipFamily
+VecClipSelected	src/VecClipSelected.lean	113	yes	SignedCutSelect, VecClipCarryGround, VecClipConsistentPlaces
+VecClipTwo	src/VecClipTwo.lean	173	yes	VecClip
+VecMask	src/VecMask.lean	111	yes	VecMaskProduct
+VecMaskBase	src/VecMaskBase.lean	46	yes	VecTreePair
+VecMaskCommon	src/VecMaskCommon.lean	87	yes	VecMaskBase
+VecMaskProduct	src/VecMaskProduct.lean	108	yes	VecMaskCommon, VecTreeLaw
+VecTree	src/VecTree.lean	127	yes	VecBasicMin, VecTreeCompare
+VecTreeAdjoint	src/VecTreeAdjoint.lean	89	yes	VecBasicMix, VecTreeOrbit
+VecTreeAmplitude	src/VecTreeAmplitude.lean	100	yes	VecTreePower
+VecTreeBuild	src/VecTreeBuild.lean	143	yes	VecTreeDefs
+VecTreeCompare	src/VecTreeCompare.lean	96	yes	VecTreeDrift, VecTreeKernel
+VecTreeCorrelation	src/VecTreeCorrelation.lean	102	yes	VecTreePair
+VecTreeDefs	src/VecTreeDefs.lean	144	yes	FRMomEnergyRow
+VecTreeDrift	src/VecTreeDrift.lean	138	yes	VecBasicFamily, VecTreeAdjoint, VecTreePick
+VecTreeKernel	src/VecTreeKernel.lean	113	yes	VecTreeAdjoint
+VecTreeLaw	src/VecTreeLaw.lean	128	yes	VecTreeDefs
+VecTreeLengths	src/VecTreeLengths.lean	246	yes	SpectralPair, SpectralRelative, VecTreeMatch, VecTreePort
+VecTreeMatch	src/VecTreeMatch.lean	57	yes	VecTreeCorrelation, VecTreeLaw
+VecTreeOffsets	src/VecTreeOffsets.lean	120	yes	VecTreeProducts
+VecTreeOrbit	src/VecTreeOrbit.lean	142	yes	VecBasic, VecTreeDefs
+VecTreePair	src/VecTreePair.lean	116	yes	FRMomEnergyThird, VecTreeSides
+VecTreePick	src/VecTreePick.lean	99	yes	VecTreeOrbit
+VecTreePort	src/VecTreePort.lean	113	yes	SpectralRequests, VecTreeSelectPower, VecTreeTwo
+VecTreePower	src/VecTreePower.lean	133	yes	VecTreeProducts
+VecTreeProducts	src/VecTreeProducts.lean	130	yes	SpectralR, VecTreeMatch
+VecTreeRows	src/VecTreeRows.lean	100	yes	VecTreeTriangle
+VecTreeSelectPower	src/VecTreeSelectPower.lean	102	yes	VecBasicJoint, VecTreeAmplitude
+VecTreeSides	src/VecTreeSides.lean	47	yes	VecTreeRows
+VecTreeTarget	src/VecTreeTarget.lean	131	yes	VecMaskProduct, VecTreeOffsets
+VecTreeTriangle	src/VecTreeTriangle.lean	110	yes	VecTree
+VecTreeTwo	src/VecTreeTwo.lean	103	yes	VecMask, VecTreeTarget
+WalkBound	src/WalkBound.lean	89	yes	WalkDivision
+WalkBudget	src/WalkBudget.lean	90	yes	WalkDirected
+WalkChart	src/WalkChart.lean	90	yes	MeshCross
+WalkData	src/WalkData.lean	92	yes	WalkInside
+WalkDirected	src/WalkDirected.lean	79	yes	WalkSelect
+WalkDivision	src/WalkDivision.lean	93	yes	WalkSegment
+WalkEliminate	src/WalkEliminate.lean	69	yes	WalkImpossible
+WalkExits	src/WalkExits.lean	96	yes	WalkChart
+WalkFamily	src/WalkFamily.lean	84	yes	WalkWeak
+WalkImpossible	src/WalkImpossible.lean	95	yes	WalkData
+WalkInside	src/WalkInside.lean	91	yes	WalkSteps
+WalkLines	src/WalkLines.lean	75	yes	WalkRepeat
+WalkPoint	src/WalkPoint.lean	97	yes	WalkBound
+WalkRepeat	src/WalkRepeat.lean	76	yes	WalkBudget
+WalkSegment	src/WalkSegment.lean	86	yes	WalkLines
+WalkSelect	src/WalkSelect.lean	102	yes	WalkFamily
+WalkSteps	src/WalkSteps.lean	97	yes	WalkPoint
+WalkWeak	src/WalkWeak.lean	84	yes	WalkExits
+Weak	src/Weak.lean	97	yes	StarsCert
+WeakExclusion	src/WeakExclusion.lean	136	yes	Weak
+WindowsData	src/WindowsData.lean	83	yes	SecondWindow
+WindowsProof	src/WindowsProof.lean	127	yes	ExactTestsRun, RawStage, WindowsData
+WordBudget	src/WordBudget.lean	156	yes	Intervals, StarsScalarCost
+WordInduction	src/WordInduction.lean	79	yes	WordPartition, WordPrices
+WordLine	src/WordLine.lean	85	yes	WordInduction
+WordPacking	src/WordPacking.lean	108	yes	MainTheorem, StarsScalarCost
+WordPartition	src/WordPartition.lean	109	yes	WordPacking, WordSpace
+WordPlateau	src/WordPlateau.lean	102	yes	WordBudget
+WordPrices	src/WordPrices.lean	93	yes	WordPlateau
+WordRays	src/WordRays.lean	51	yes	RayPatternWord, WordLine
+WordSpace	src/WordSpace.lean	97	yes	WordBudget
+WrongColor	src/WrongColor.lean	98	yes	PoleSupport
